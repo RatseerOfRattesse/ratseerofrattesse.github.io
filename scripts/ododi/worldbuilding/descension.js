@@ -49,7 +49,7 @@ async function deriveKey(password, salt) {
   return derivedKey;
 }
 
-/**
+/*
 async function encryptData(data, password) {
   const salt = new Uint8Array([178,176,145,22,255,239,153,126,103,223,217,107,78,0,142,21]); //window.crypto.getRandomValues(new Uint8Array(16)); // 128-bit salt
   const iv = new Uint8Array([81,142,92,232,80,49,44,30,16,182,117,75]); //window.crypto.getRandomValues(new Uint8Array(12)); // 12 bytes for AES-GCM
@@ -78,7 +78,7 @@ async function encryptData(data, password) {
     salt,
   };
 }
-**/
+*/
 
 async function decryptData(encryptedData, password) {
   const { ciphertext, iv, authTag, salt } = encryptedData;
@@ -191,7 +191,6 @@ async function submit() {
 
     //console.log(hashed);
     const decryptedLink = await decryptData(link, hashed);
-    //console.log(decryptedLink);
     if (decryptedLink != null && decryptedLink.includes("https://")) {
         clearance.innerText = "ACCEPTED. WELCOME, VENERABLE DAESA.";
         await wait(200);
