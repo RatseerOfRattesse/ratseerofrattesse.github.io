@@ -1,10 +1,97 @@
+body {
+    background-color: #9ccfd8;
+}
+
 #layer0 {
     transform:translate3d(-11px, 46px,-1.3px) scale(2.3);
 }
 #layer1 {
     transform:translate3d(0, 750px,-.7px) scale(1.7);
+    @media (max-width: 1024px) {
+        transform:translate3d(-11px, 350px,-1.3px) scale(2.3);
+        z-index: 1;
+    }
 }
 #layer2 {
     transform:translate3d(0, 1250px,-.4px) scale(1.6);
+    img {
+        -webkit-mask-image: linear-gradient(to bottom, black 90%, transparent);
+        mask-image: linear-gradient (to bottom, black 90%, transparent);
+        -webkit-mask-size: cover;
+        mask-size: cover;
+    }
+    @media (max-width: 1024px) {
+        transform:translate3d(-11px, 800px,-1.3px) scale(2.3);
+        z-index: 2;
+    }
+}
+#layer3 {
+    transform:translate3d(0, 750px,-.1px) scale(1.1);
+    img {
+        -webkit-mask-image: linear-gradient(to bottom, black 90%, transparent);
+        mask-image: linear-gradient (to bottom, black 90%, transparent);
+        -webkit-mask-size: cover;
+        mask-size: cover;
+    }
+    @media (max-width: 1024px) {
+        transform:translate3d(-11px, 800px,-1.3px) scale(2.3);
+        z-index: 3;
+    }
+}
+#layer4 {
+    transform:translate3d(0, 1000px,.1px) scale(.9);
+    img {
+        -webkit-mask-image: linear-gradient(to bottom, black 90%, transparent);
+        mask-image: linear-gradient (to bottom, black 90%, transparent);
+        -webkit-mask-size: cover;
+        mask-size: cover;
+    }
+    @media (max-width: 1024px) {
+        transform:translate3d(-11px, 1000px,-1.3px) scale(2.3);
+        z-index: 4;
+    }
 }
 
+.ghost {
+    width: 10vh;
+    object-fit: contain;
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    justify-content: center;
+    img {
+        width: 100%;
+        position: absolute;
+        z-index: 4;
+    }
+    p {
+        margin-top: 40%;
+        z-index: 5;
+        text-shadow: 1px 1px 0px #1f1d2e;
+    }
+}
+
+.graveyardModal {
+    width: 30vw;
+    @media (max-width: 1024px) {
+        width: 80vw;
+        font-size: 2vh;
+    }
+}
+
+.alignedParagraph {
+    inset: 0;
+    place-self: center;
+    position: fixed;
+    z-index: 2;
+    overflow: clip;
+    width: 35%;
+}
+
+body:has(.alignedParagraph:hover) {
+  overflow: hidden;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
