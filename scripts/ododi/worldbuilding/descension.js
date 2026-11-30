@@ -195,7 +195,7 @@ async function submit() {
     if (decryptedLink != null && decryptedLink.includes("https://")) {
         clearance.innerText = "ACCEPTED. WELCOME, VENERABLE DAESA.";
         await wait(200);
-        window.location.assign("https://file.garden/Zi28N2lFSSn-KxkR/ododi/rori/lost.html");
+        window.location.assign(decryptedLink);
     } else {
         var words = password.split(" ");
         var hashedWords = [];
