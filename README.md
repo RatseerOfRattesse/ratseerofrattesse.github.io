@@ -1,3 +1,5 @@
+HI TERRA REVIEWERS!! A SMALL NOTICE FOR YALL, THE GRAVEYARD GHOSTS SOMETIMES GET STUCK IN A LINE AT THE BOTTOM OF THE PAGE, THIS IS KNOWN AND I DIDND'T HAVE TIME TO FIX IT SO I LEFT IT TIL NEXT WEEK. THOUGHT I SHOULD NOTE IT HERE CUZ I FORGOT IN THE SHIP MSG, SORRY!
+
 https://ratseerofrattesse.github.io/
 
 This is a personal website for RatseerOfRattesse, containing their portfolio and projects (such as Our Deities of Dreadful Ineptitude and Celestial Capitalist (w/ idi0cy)). It is also to hold links for their socials and other works, such as other stories, games, mods, and the like. May host some writing tools in future? Depends. A reviewer might say this is a description of the website. It's here for in future when I need a proper job and have to show my portfolio around to the moguls of the animation landscape, and also for fun I suppose, and also for the indie webcomic dream. A reviewer may also say that these are reasons I made this project.
