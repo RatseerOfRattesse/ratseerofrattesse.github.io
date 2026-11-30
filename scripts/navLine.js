@@ -10,8 +10,15 @@ var scrollPercent = scrollableDistance > 0
     : 0;
 
 var indicatorPos = 0;
+
+const isDesktop = window.matchMedia("(min-width: 1440px)").matches;
+
 indicatorPos = 0.4175*scrollPercent;
-scrollIndicator.style.transform= `translate3d(-0.9vw, ${indicatorPos+18}svh, 0)`
+if (isDesktop) {
+    scrollIndicator.style.transform= `translate3d(-0.9vw, ${indicatorPos+18}svh, 0)`
+} else {
+    scrollIndicator.style.transform= `translate3d(-0.9vw, ${indicatorPos-31}svh, 0)`
+}
 
 window.addEventListener('scroll', () => {
     scrollTop = window.scrollY || document.documentElement.scrollTop;
@@ -26,7 +33,11 @@ window.addEventListener('scroll', () => {
         ? (scrollTop / scrollableDistance) * 100
         : 0;
 
-    indicatorPos = 0.4175*scrollPercent;
 
-    scrollIndicator.style.transform= `translate3d(-0.9vw, ${indicatorPos+18}svh, 0)`
+    indicatorPos = 0.4175*scrollPercent;
+    if (isDesktop) {
+        scrollIndicator.style.transform= `translate3d(-0.9vw, ${indicatorPos+18}svh, 0)`
+    } else {
+        scrollIndicator.style.transform= `translate3d(-0.9vw, ${indicatorPos-31}svh, 0)`
+    }
 });
