@@ -221,8 +221,6 @@ for (const child of container.children) {
         pos += -2*delta;
         if (pos < 0) {
             pos = 250;
-            currentTime = 0;
-            lastTime = 0;
         }
         child.style.top = `${pos}vh`;
         requestAnimationFrame(animate);
