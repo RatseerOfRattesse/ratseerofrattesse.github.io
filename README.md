@@ -7,7 +7,7 @@ Built in IntelliJ because I know the keyboard shortcuts and don't wanna install 
 Here's a few screenies for the reviewers.
 
 This Week: The Graveyard
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b7a891cb-15ca-4b37-b5ed-12e9ead5dc9b" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bc031b5e-4c32-4e31-a177-1a620b2d3909" />
 
 General Stuff:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/86601c71-4af2-4fe6-bfb9-28d52e38d276" />
