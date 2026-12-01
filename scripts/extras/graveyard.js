@@ -216,14 +216,17 @@ for (const child of container.children) {
     let lastTime = performance.now();
 
     function animate(currentTime) {
+        let speed = 1
         const delta = (currentTime - lastTime) / 1000;
         lastTime = currentTime;
-        pos += -2*delta;
+        pos += -speed*delta;
         if (pos < 0) {
-            pos = 250;
+            pos = Math.random() * 280;
+            requestAnimationFrame(animate);
+        } else {
+            child.style.top = `${pos}vh`;
+            requestAnimationFrame(animate);
         }
-        child.style.top = `${pos}vh`;
-        requestAnimationFrame(animate);
     }
 
     requestAnimationFrame(animate);
