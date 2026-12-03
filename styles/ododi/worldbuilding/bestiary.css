@@ -1,32 +1,45 @@
 .bestiary {
     display: flex;
-    z-index: 3;
-    padding-top: 100px;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
+    padding-top: 3vh;
     background-color: hsla(247deg 23% 15% / 0.5);
     margin: 5vh 0;
+    @media (max-width: 1440px) {
+        height: 200vh;
+    }
 }
 
 .bestiarySlide {
-    background: url("/assets/img/misc/ododi/worldbuilding/bestiary/parchment.png");
+    background: url("/assets/img/misc/ododi/worldbuilding/bestiary/tablet.png");
     background-size: cover;
-    color: #524f67;
-    padding: 5vh;
-    gap: 2vh;
+    background-repeat: no-repeat;   
+    padding: 7vh;
     .tooltip {
         color: #908caa;
     }
+    .small {
+        color: #e0def4;
+    }
+    @media (max-width: 1440px) {
+        flex-direction: column;
+        padding: 3vh;
+    }
+    animation: fadeIn 0.25s ease-in-out forwards;
+}
+
+.bestiaryImg {
+    margin: auto 0;
 }
 
 .bestiaryDivider {
     font-size: 4.5vh;
     line-height: 0;
+    @media (max-width: 1440px) {
+        display: none;
+    }
 }
 
 .bestiarySplash {
+    align-content: center;
     width: 30vw;
     .bestiaryImg {
         width: 100%;
@@ -34,11 +47,25 @@
     .bestiaryHeader {
         display: flex;
         line-height: 0.5;
+        @media (max-width: 1440px) {
+            flex-direction: column;
+        }
+    }
+    @media (max-width: 1440px) {
+        width: 30vh;
     }
 }
 
 .bestiaryInfo {
     width: 30vw;
+    height: 78vh;
+    @media (max-width: 1440px) {
+        width: 30vh;
+    }
+    font-family: Aubrey;
+    p {
+        text-indent: 2em each-line;
+    }
 }
 
 .bestiaryPrev,
