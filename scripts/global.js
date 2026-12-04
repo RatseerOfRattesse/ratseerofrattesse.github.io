@@ -24,10 +24,18 @@ document.addEventListener('keydown', (event) => {
 });
 
 var plusXs = document.querySelectorAll('.plusX');
-for(i=0; i<=plusXs.length; i++) {
-  plusXs[i].addEventListener('click', function() {
-    this.classList.toggle('active');
-  }, false);
+if (plusXs != null) {
+  for(i=0; i<=plusXs.length-1; i++) {
+    plusXs[i].addEventListener('click', function() {
+      this.classList.toggle('active');
+    }, false);
+  }
+}
+
+var admonitions = document.querySelectorAll('.admonition');
+for(i=0; i<=admonitions.length-1; i++) {
+  console.log(admonitions[i].getAttribute("data-text"));
+  admonitions[i].insertAdjacentHTML('afterbegin', `<p class="admonitionContent">${admonitions[i].getAttribute("data-text")}</p>`);
 }
 
 //FOLLOWING CODE AND COMMENT PROVIDED BY MICHAEL WENDER https://gist.github.com/mwender/6e9391db550102508a7f2db08d215599

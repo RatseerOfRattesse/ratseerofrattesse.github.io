@@ -476,6 +476,7 @@ code {
     cursor: pointer;
     border-bottom: 2px dashed #c4a7e7;
     color: #9ccfd8;
+    text-indent: 0;
 }
 
 .tooltip::before {
@@ -1416,4 +1417,60 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     @media (max-width: 1440px) {
         height: 9vh;
     }
+}
+
+.paragraph {
+    text-indent: 2em each-line;
+}
+
+.admonition {
+    --admonition-bg-color: currentColor;
+    padding: 0.5vh;
+    border-radius: 10px;
+    display: flex;
+    .admonitionContent {
+        padding: 0.5vh;
+        border-radius: 10px;
+        background-color: inherit;
+    }
+    p {
+        .tooltip {
+            color: #9ccfd8;
+        }
+    }
+}
+.admonition::before {
+    font-size: 5vh;
+    margin: auto 1vh;
+    padding: 1vh;
+    border-radius: 10px;
+}
+
+.danger {
+    background-color: hsla(343deg 76% 68% / 0.2);
+}
+.danger::before{
+    content: "⩍";
+    background-color: hsla(343deg 76% 68% / 0.2);
+}
+.info {
+    background-color: hsla(189deg 43% 73% / 0.2);
+}
+.info::before{
+    content: "i";
+    background-color: hsla(189deg 43% 73% / 0.2);
+}
+.quote {
+    background-color: hsla(267deg 57% 78% / 0.2);
+}
+.quote::before{
+    content: ">";
+    background-color: hsla(267deg 57% 78% / 0.2);
+}
+.warning {
+    background-color: hsla(35deg 88% 72% / 0.2);
+}
+.warning::before{
+    content: "!";
+    background-color: hsla(35deg 88% 72% / 0.2);
 }

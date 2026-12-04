@@ -23,11 +23,6 @@
         flex-direction: column;
         padding: 3vh;
     }
-    animation: fadeIn 0.25s ease-in-out forwards;
-}
-
-.bestiaryImg {
-    margin: auto 0;
 }
 
 .bestiaryDivider {
@@ -40,6 +35,7 @@
 
 .bestiarySplash {
     align-content: center;
+    justify-content: center;
     width: 30vw;
     .bestiaryImg {
         width: 100%;
@@ -54,6 +50,16 @@
     @media (max-width: 1440px) {
         width: 30vh;
     }
+    animation: fadeIn 0.5s ease-in-out forwards;
+}
+
+
+.coverImg {
+    width: 60vw;
+}
+
+.foreword {
+    align-content: center;
 }
 
 .bestiaryInfo {
@@ -63,9 +69,7 @@
         width: 30vh;
     }
     font-family: Aubrey;
-    p {
-        text-indent: 2em each-line;
-    }
+    animation: fadeIn 0.5s ease-in-out forwards;
 }
 
 .bestiaryPrev,

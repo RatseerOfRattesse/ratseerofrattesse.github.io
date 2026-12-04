@@ -1,3 +1,11 @@
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft') {
+      incrementBestiarySlide(-1);
+    } else if (event.key === 'ArrowRight') {
+      incrementBestiarySlide(1);
+    }
+});
+
 var slideIndex = 1;
 showBestiarySlide(slideIndex);
 

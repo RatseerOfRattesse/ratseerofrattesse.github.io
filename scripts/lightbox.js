@@ -35,6 +35,15 @@ document.addEventListener('keydown', (event) => {
     }
 });
 
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft') {
+      incrementSlide(-1);
+    } else if (event.key === 'ArrowRight') {
+      incrementSlide(1);
+    }
+});
+
+
 function closeLightbox() {
     for (i = 0; i < lightboxes.length; i++) {
         lightboxes[i].style.display = "none";
