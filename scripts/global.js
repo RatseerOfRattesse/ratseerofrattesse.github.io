@@ -33,9 +33,11 @@ if (plusXs != null) {
 }
 
 var admonitions = document.querySelectorAll('.admonition');
-for(i=0; i<=admonitions.length-1; i++) {
-  console.log(admonitions[i].getAttribute("data-text"));
-  admonitions[i].insertAdjacentHTML('afterbegin', `<p class="admonitionContent">${admonitions[i].getAttribute("data-text")}</p>`);
+if (admonitions != null) {
+  for(i=0; i<=admonitions.length-1; i++) {
+    console.log(admonitions[i].getAttribute("data-text"));
+    admonitions[i].insertAdjacentHTML('afterbegin', `<p class="admonitionContent">${admonitions[i].getAttribute("data-text")}</p>`);
+  }
 }
 
 //FOLLOWING CODE AND COMMENT PROVIDED BY MICHAEL WENDER https://gist.github.com/mwender/6e9391db550102508a7f2db08d215599
