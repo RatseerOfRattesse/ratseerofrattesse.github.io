@@ -1,5 +1,3 @@
-HI TERRA REVIEWERS!! A SMALL NOTICE FOR YALL, THE GRAVEYARD GHOSTS SOMETIMES GET STUCK IN A LINE AT THE BOTTOM OF THE PAGE, THIS IS KNOWN AND I DIDND'T HAVE TIME TO FIX IT SO I LEFT IT TIL NEXT WEEK. THOUGHT I SHOULD NOTE IT HERE CUZ I FORGOT IN THE SHIP MSG, SORRY!
-
 https://ratseerofrattesse.github.io/
 
 This is a personal website for RatseerOfRattesse, containing their portfolio and projects (such as Our Deities of Dreadful Ineptitude and Celestial Capitalist (w/ idi0cy)). It is also to hold links for their socials and other works, such as other stories, games, mods, and the like. May host some writing tools in future? Depends. A reviewer might say this is a description of the website. It's here for in future when I need a proper job and have to show my portfolio around to the moguls of the animation landscape, and also for fun I suppose, and also for the indie webcomic dream. A reviewer may also say that these are reasons I made this project.
@@ -11,11 +9,6 @@ Here's a few screenies for the reviewers.
 This Week: The Graveyard
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bc031b5e-4c32-4e31-a177-1a620b2d3909" />
 
-General Stuff:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/86601c71-4af2-4fe6-bfb9-28d52e38d276" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/259d906f-233f-4ad1-9cc9-6c03bcf3b63a" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ac810207-c109-41df-83b0-0730db512295" />
-
 Built previously with Material for MkDocs and currently undergoing a revamp using pure CSS/HTML/JS. For the like five people who saw it, the old site is defunct and will not be coming back. Its files may still be viewed in the 'old' folder of the repo root. The ODODIWiki site is still up at its usual URL, and its repo is public per usual. It will probably also be archived.
 
 Reference and code snippets taken from:
@@ -25,3 +18,8 @@ Reference and code snippets taken from:
 - https://mojoauth.com/security-guides/sha-1-in-javascript-in-browser
 - https://medium.com/@thomas_40553/how-to-secure-encrypt-and-decrypt-data-within-the-browser-with-aes-gcm-and-pbkdf2-057b839c96b6
 - https://codepen.io/empatheticpolyglot/pen/LWBLNW
+
+Gallery:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/86601c71-4af2-4fe6-bfb9-28d52e38d276" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/259d906f-233f-4ad1-9cc9-6c03bcf3b63a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ac810207-c109-41df-83b0-0730db512295" />
