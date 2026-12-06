@@ -63,6 +63,8 @@
 }
 
 .bestiaryInfo {
+    align-content: center;
+    justify-content: center;
     width: 30vw;
     height: 78vh;
     @media (max-width: 1440px) {
@@ -99,4 +101,32 @@
 .bestiaryPrev:hover,
 .bestiaryNext:hover {
   background-color: rgba(0, 0, 0, 0.8);
+}
+
+.loading {
+    text-align: center;
+}
+
+.saveButton {
+    text-align: center;
+    padding: 0.5vh;
+    border-radius: 10px;
+    background-color: hsla(189deg 43% 73% / 0.2);
+}
+
+.saveButton:hover {
+    background-color: hsla(189deg 43% 73% / 0.5);
+    cursor: pointer;
+}
+
+#copyLink {
+    transform: translateY(-10vh);
+    transition: transform 2s ease;
+    opacity: 0;
+}
+
+#copyLink.active {
+    transform: translateY(0);
+    transform: translateY(-3vh);
+    opacity: 1;
 }

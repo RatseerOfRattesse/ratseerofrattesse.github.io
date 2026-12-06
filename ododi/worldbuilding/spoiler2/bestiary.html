@@ -17,8 +17,8 @@
     <link rel="stylesheet" href="/styles/ododi.css">
     <link rel="stylesheet" href="/styles/ododi/worldbuilding.css">
     <link rel="stylesheet" href="/styles/ododi/worldbuilding/bestiary.css">
-    <script src="/scripts/ododi/worldbuilding/bestiary.js" defer></script>
     <script src="/scripts/lightbox.js" defer></script>
+    <script src="/scripts/ododi/worldbuilding/bestiary.js" defer></script>
     <script src="/scripts/global.js" defer></script>
     <title>The Interdasannal Bestiary</title>
 </head>
@@ -34,6 +34,9 @@
     <p><a href="https://sheezy.art/ratseerofrattesse">Sheezy</a>,</p>
     <p><a href="https://artfol.app/@RatseerOfRattesse">Artfol</a>,</p>
     <p>And join the <a href="https://discord.gg/HjbmKQRdPa">Discord of Dreadful Ineptitude</a> if ya like the series!</p>
+</div>
+<div class="overlayButton" id="copyLink">
+    <p>Link copied.</p>
 </div>
 <ul class="navbar">
     <li>
@@ -101,10 +104,10 @@
     <div class="alignedParagraph worldbuildingParagraph fadeIn loreIntro">
         <div>
             <p class="small">LORE ARTICLE // THE INTERDASANNAL BESTIARY// </p>
-            <p><b>A verion hunter's index of the strange beasts and monsters that inhabit the void.</b></p>
+            <p><b>A verion hunter's index of the strange beasts and monsters that inhabit the dasa.</b></p>
         </div>
         <div class="alignedDivider"></div>
-        <img src="/assets/img/misc/ododi/runes/laezSineOhn.png" class="textRuneRow loreArticleDesc">
+        <div class="admonition warning" data-text="<b>THIS ARTICLE IS SPOILER LEVEL II</b> // Articles that talk about things <i>readily available</i> in the <i>currently released</i> story."></div>
     </div>
     
     <div class="bestiary">
@@ -113,19 +116,86 @@
             <div class="bestiarySplash">
                 <img src="/assets/misc/hclogo.png" class="bestiaryImg">
             </div>
-            <div class="bestiaryInfo foreword">
+            <div class="bestiaryInfo foreword" id="foreword">
                 <h1>THE VERIFOLK HUNTER'S BESTIARY | FOREWORD</h1>
                 <h2 class="small">166TH SECTOR EDITION</h2>
                 <hr>
-                <div class="admonition info" data-text="This tablet is a catalogue of void-dwelling creatures that the general Verifolk may interact with on excursions, standardized across the 166th Dasal Sector of the Korollo Dasannak. This copy may mismatch when compared to those of other Sectors. This edition is distributed from roving city Kasalla (<span class='tooltip' data-tooltip='++(-215.092, +092.523)'>current loc.</span>); for help or more information, please contact the metamail address 'bestiary@vri.seer.166.krl'.">
+                <div class="admonition info" data-text="This tablet is a catalogue of various creatures that the general Verifolk may interact with on hunts anywhere in the Diaspora lands, standardized across the 166th Dasal Sector of the Korollo Dasannak. This copy may mismatch when compared to those of other Sectors. This edition is distributed from roving city Kasalla (<span class='tooltip' data-tooltip='+++(-215.092, +092.523)'>current loc.</span>); for help or more information, please contact the metamail address 'bestiary@vri.seer.166.krl'.">
                 </div>
                 <p class="paragraph">The dawn of the modern day Verian Diaspora was a time where Verifolk lived in compound dwellings as do many dasal citizens today. Within cities spanning planets, each home to uncountable numbers, our ancestors lived and went and laid legacies. We have since dispersed, sprung from hive to star-speckled myriad, discarded our cities for villages afloat the dasal winds. Yet, the Diaspora has never been as cohesive as it is today.</p>
-                <p class="paragraph">It is because of this distant unity that the space of the Diaspora have maintained their richness and colours, whereas the space of the other Majors live on only Immortal blessings, richness long enveloped by geometry and colours reserved for rare pockets. Distant unity has kept our people remembered, our dasannaks and our voidspace wild.</p>
+                <p class="paragraph">We made ourselves gifted and have reaped the benefits ever since, and used our gifts to the fullest. We traverse the Void without fear, speak to its inhabitants like neighbours; we have become both sides of the coin. It would be a waste for such prowess to go to waste, which is why the Diaspora still remembers its origins.</p>
+                <p class="paragraph">It is because not because of our gifts that the space of the Diaspora have maintained their richness and colours, whereas the space of the other Majors live on only Immortal blessings, richness long enveloped by geometry and colours reserved for rare pockets. These wonders are all our own will and unity, and our promise to the dasa that we will return what it has gifted us. Our practices have kept our people remembered, our dasannaks and our voidspace wild.</p>
                 <p class="paragraph">This tablet is not just a guide for hunters of the void wilds; it is a mandate of stewardship to our legacy. For Verifolk do not hunt so much as exchange, and each of us should do well to remember that. That we do not engorge ourselves on our winnings, that lavishness is folly when the self lies in the fundamental. The Diaspora need not grow without cause, need no gold nor gods. This catalogue operates under such conditions, and so does the Diaspora, thus we hope you will as well.</p>
                 <p class="paragraph"> We will float evermore upon the dasal winds, admiring the colours afforded by our abstainment. As the dasa drifts into the grey, our future shall be as rich as past and present.</p>
                 <p class="paragraph">- Jukkas, son of Lychas, Chief Veriseer of Recordkeeping</p>
             </div>
         </div>
+
+        <div class="bestiarySlide">
+            <div class="bestiarySplash">
+                <div class="bestiaryHeader">
+                    <div>
+                        <h1 class="aubrey">Orohsco</h1>
+                        <p class="small">BEAR OF THE VOID</p>
+                    </div>
+                    <p class="bestiaryDivider">//<p>
+                    <div>
+                        <p class="small">DANGER CLASS</p>
+                        <h2><span class="tooltip" data-tooltip="Variable aggressiveness">DAEN</span>-<span class="tooltip" data-tooltip="Approach with caution">AZPOL</span></h2>
+                    </div>
+                </div>
+                <img src="/assets/misc/hclogo.png" class="bestiaryImg imageBoxImage lightboxCapable" onclick="openLightbox(); setSlide(1);">
+            </div>
+            <div class="bestiaryInfo">
+                <h2>DESCRIPTION</h2>
+                <hr>
+                <p class="paragraph">The Orohsco is a Void dwelling animal who appears in the aurasphere much like a bear in the physisphere. These are not determinedly a single species but a class of many different Void beings that possess similar qualities but also many variable ones. It is believed this bear-like shape is somehow efficient or fundamental for Void lifeforms.</p>
+                <h3>HABITAT</h3>
+                <hr>
+                <p class="paragraph">Found semi-commonly across the +xx half of the known dasa, which the Diaspora's territory lies inside of.</p>
+                <h3>BEHAVIOUR</h3>
+                <hr>
+                <p class="paragraph">Orohscos share the common ability to consume almost anything that enters its jaw. Entering an Orohsco's maw is an instant death sentence for just about anything. Inconsistent abilities of these creatures include various abilities that we've yet to determine the effect of. These abilities often produce various effects on physical matter, such as melting, twisting, and other deformations. These are assumed to be side effects as a Void-dwelling creature has no reason to evolve ways to directly affect physical matter.</p>
+                <h3>HUNTING</h3>
+                <hr>
+                <p class="paragraph">The Orohsco population, as of last census, extremely expansive across the universe. An Orohsco must be older than four cycles to hunt, which may be determined by the growth of additional ears past this point. Orohscos will more likely run than fight, but should you encounter one with its children nearby, they will become aggressive. Their instant-kill mouths make them risky to hunt for the unexperienced. Their physisphere deforming abilities make them particularly dangerous to physi-aural creatures such as Verifolk. Hunters should place discreet physical matter around them to see the extent of their target's specific deformation capabilities.</p>
+                <div class="saveButton" onclick="savePage(2)"><p class="small saveButton">CLICK TO COPY LINK</p></div>
+            </div>
+        </div>
+        
+        <div class="bestiarySlide">
+            <div class="bestiarySplash">
+                <div class="bestiaryHeader">
+                    <div>
+                        <h1 class="aubrey">Morohborr</h1>
+                        <p class="small">THE COSMIC PEST</p>
+                    </div>
+                    <p class="bestiaryDivider">//<p>
+                    <div>
+                        <p class="small">DANGER CLASS</p>
+                        <h2><span class="tooltip" data-tooltip="Aggressive">MORAI</span>-<span class="tooltip" data-tooltip="Safe to approach">JAZ</span></h2>
+                    </div>
+                </div>
+                <img src="/assets/misc/hclogo.png" class="bestiaryImg imageBoxImage lightboxCapable" onclick="openLightbox(); setSlide(2);">
+            </div>
+            <div class="bestiaryInfo">
+                <h2>DESCRIPTION</h2>
+                <hr>
+                <p class="paragraph">The Morohborr is the most common creature one may encounter in the wilds. It is a metaphysical being that is almost pure motive spirit, with a mind that can only process as much as the average watertank pet. They are incredibly aggressive and will attack almost anything.</p>
+                <h3>HABITAT</h3>
+                <hr>
+                <p class="paragraph">Across physical spaces of all Six Majors. They possess Void-travelling ability but have since settled into their new habitats. The Diaspora has contained them to the Ahkono and Lahlono regions and are quickly being culled further back. The Veriseers hope to eradicate them from our territory by the 12^12 cycle.</p>
+                <h3>BEHAVIOUR</h3>
+                <hr>
+                <p class="paragraph">Possesses various claws and spines and is bulky. Will attack on sight but are not very observant. Amirlith installed an off switch for 'ease of use' during engineering, located on the back. It needs only be punctured and the creature will go down.</p>
+                <h3>HUNTING</h3>
+                <hr>
+                <p class="paragraph">Hunting is highly encouraged and relatively safe. Most guides will have resources for the hunting of morohborr and it is a highly accessible activity. Local Veriseers will be happy to hire any hunter to hunt them.</p>
+                <p class="paragraph">Morohborr were engineered by Amirlith as a means to clear out undesirable wildlife in various environments, but have become an invasive species for the Diaspora lands following the Union's establishment of the voidway. It is the fault of Amirlith that these creatures occupy our spaces and are continuing to ruin our ecologies. Though the culling has been well underway for the past cycle, progress is slow. There is no courtesy afforded to such a creature beyond a swift, painless death.</p>
+                <div class="saveButton" onclick="savePage(3)"><p class="small saveButton">CLICK TO COPY LINK</p></div>
+            </div>
+        </div>
+
         <div class="bestiarySlide">
             <div class="bestiarySplash">
                 <div class="bestiaryHeader">
@@ -139,45 +209,84 @@
                         <h2><span class="tooltip" data-tooltip="Variable Aggressiveness">DAEN</span>-<span class="tooltip" data-tooltip="Approach at their discretion.">LAISA</span></h2>
                     </div>
                 </div>
-                <img src="/assets/misc/hclogo.png" class="bestiaryImg">
+                <img src="/assets/misc/hclogo.png" class="bestiaryImg imageBoxImage lightboxCapable" onclick="openLightbox(); setSlide(3);">
             </div>
             <div class="bestiaryInfo">
                 <h2>DESCRIPTION</h2>
                 <hr>
                 <p class="paragraph">The Spherewalker is a rare result of a soul lost in the void. As the body deteriorates, only the soul is left behind, without its physical shell and left at the mercy of the void and its inhabitantss. Rarely, a particularly powerful soul may develop adaptions to this state, creating a Spherewalker. The mechanics of this phenomenon are poorly understood, as Spherewalkers either cannot or will not speak with us, and interdasannal civilization is yet to create safe ways of travelling the void.</p>
                 <p class="paragraph">Verifolk believe each Spherewalker to be a spirit of the void and our continued passivity towards them (in comparison with the other factions) has fostered the occasional helpful gesture. Lost Verion can often broadcast to a Spherewalker and get a gesture of direction in return. It is not known how they know the destination of any given individual. Spherewalkers are of utmost regard to Verifolk, but the other of the Majors see them as abominations.</p>
-                <h3>CAPABILITY</h3>
+                <h3>HABITAT</h3>
+                <hr>
+                <p class="paragraph">Found all across the Void, but never enter physical dasannaks.</p>
+                <h3>BEHAVIOUR</h3>
                 <hr>
                 <p class="paragraph">The full power of a Spherewalker has never been demonstrated. We have never seen one exhausted, dead, or otherwise suffering, nor know what such a state would look like for them. Other factions have attempted to engage them in combat - there was even a Daethaian capture mission once. All of these attempts were met by the expedition returning vegetative, dead set on driving back home and then entering comas for variable time periods. None remember the events after the fact. It is the Verifolk belief that these are acts of mercy. Spherewalkers are never to be engaged in conflict and should not be approached unless you are.</p>
                 <p class="paragraph">Spherewalkers have occasionally been reported as shapeshifting, going from their bestial forms to more intelligent-presenting ones. The reporters in question are almost always killed shortly thereafter. It is hypothesized by many Veriseer that to show this 'true-form' may be a gesture of trust, and thus a betrayal to share of such an encounter. As always, we Verifolk must defer to the Spherewalkers.</p>
-                <h3>CONSERVATION</h3>
-                <hr>
-                <p class="paragraph">Other factions are indeed sometimes hostile to the Spherewalkers, but they do not pose any threat.</p>
                 <h3>HUNTING</h3>
                 <hr>
-                <p class="paragraph">Do not engage in combat.</p>
+                <p class="paragraph">Other factions are indeed sometimes hostile to the Spherewalkers, but they do not pose any threat, as do Verifolk. Do not engage in conflict.</p>
+                <div class="saveButton" onclick="savePage(4)"><p class="small saveButton">CLICK TO COPY LINK</p></div>
             </div>
         </div>
+
         <div class="bestiarySlide">
             <div class="bestiarySplash">
                 <div class="bestiaryHeader">
                     <div>
-                        <h1 class="aubrey">NAME</h1>
-                        <p class="small">SUBTITLE</p>
+                        <h1 class="aubrey">Lmahsco</h1>
+                        <p class="small">GOOSE OF THE VOID</p>
                     </div>
                     <p class="bestiaryDivider">//<p>
                     <div>
                         <p class="small">DANGER CLASS</p>
-                        <h2><span class="tooltip" data-tooltip="Variable Aggressiveness">DAEN</span>-<span class="tooltip" data-tooltip="RISK FACTOR DO NOT APPROACH">LAISA</span></h2>
+                        <h2><span class="tooltip" data-tooltip="Aggressive">MORAI</span>-<span class="tooltip" data-tooltip="Approach with caution">AZPOL</span></h2>
                     </div>
                 </div>
-                <img src="/assets/misc/hclogo.png" class="bestiaryImg">
+                <img src="/assets/misc/hclogo.png" class="bestiaryImg imageBoxImage lightboxCapable" onclick="openLightbox(); setSlide(4);">
+            </div>
+            <div class="bestiaryInfo">
+                <h2>DESCRIPTION</h2>
+                <hr>
+                <p class="paragraph">The Lmahsco is a Void dwelling animal who appears in the aurasphere much like a goose in the physisphere. These are not determinedly a single species but a class of many different Void beings that possess similar qualities but also many variable ones. It is believed this goose-like shape is somehow efficient or fundamental for Void lifeforms.</p>
+                <h3>HABITAT</h3>
+                <hr>
+                <p class="paragraph">Found semi-commonly across the -xx half of the known dasa. The Diaspora does not have any territory in this region, but the Lmahsco fabric is a popular food among Verifolk.</p>
+                <h3>BEHAVIOUR</h3>
+                <hr>
+                <p class="paragraph">Lmahscos share the common ability to spaceskip, displacing itself from one position to another nearby position instantaneously, without crossing the space between. They will often chain this ability to the limits of its range to move quickly. Inconsistent abilities of these creatures include various abilities that we've yet to determine the effect of. These abilities often produce various effects on physical matter, such as melting, twisting, and other deformations. These are assumed to be side effects as a Void-dwelling creature has no reason to evolve ways to directly affect physical matter.</p>
+                <h3>HUNTING</h3>
+                <hr>
+                <p class="paragraph">The Lmahsco population, as of last census, extremely expansive across the universe. A Lmahsco must be older than four cycles to hunt, which may be determined by the growth of additional wings past this point. Lmahscos are very aggressive and attack on sight. Their spaceskipping make them hard to combat directly, so its recommended to attempt to shoot one down from range. Their physisphere deforming abilities make them particularly dangerous to physi-aural creatures such as Verifolk. Hunters should place discreet physical matter around them to see the extent of their target's specific deformation capabilities.</p>
+                <div class="saveButton" onclick="savePage(5)"><p class="small saveButton">CLICK TO COPY LINK</p></div>
+            </div>
+        </div>
+
+        <!--TODO WE NEED COSMIC GOOSE -->
+
+        <!--div class="bestiarySlide">
+            <div class="bestiarySplash">
+                <div class="bestiaryHeader">
+                    <div>
+                        <h1 class="aubrey">MOROHBORR</h1>
+                        <p class="small">THE COSMIC PEST</p>
+                    </div>
+                    <p class="bestiaryDivider">//<p>
+                    <div>
+                        <p class="small">DANGER CLASS</p>
+                        <h2><span class="tooltip" data-tooltip="Aggressive">MORAI</span>-<span class="tooltip" data-tooltip="Safe to approach">JAZ</span></h2>
+                    </div>
+                </div>
+                <img src="/assets/misc/hclogo.png" class="bestiaryImg imageBoxImage lightboxCapable" onclick="openLightbox(); setSlide(1);">
             </div>
             <div class="bestiaryInfo">
                 <h2>DESCRIPTION</h2>
                 <hr>
                 <p class="paragraph"></p>
-                <h3>CAPABILITY</h3>
+                <h3>HABITAT</h3>
+                <hr>
+                <p class="paragraph"></p>
+                <h3>BEHAVIOUR</h3>
                 <hr>
                 <p class="paragraph"></p>
                 <h3>CONSERVATION</h3>
@@ -187,8 +296,48 @@
                 <hr>
                 <p class="paragraph"></p>
             </div>
+        </div-->
+
+        <div class="bestiarySlide">
+            <div class="bestiarySplash">
+                <img src="/assets/misc/hclogo.png" class="bestiaryImg imageBoxImage lightboxCapable" onclick="openLightbox(); setSlide(1);">
+            </div>
+            <div class="bestiaryInfo loading">
+                <h2>ERROR... LOADING RESOURCES...</h2>
+            </div>
         </div>
+
         <a class="bestiaryNext" onclick="incrementBestiarySlide(1)">-></a>
+    </div>
+
+    <div class="lightbox">
+        <button class="closeLightbox closeLightbox-cancel" onclick="closeLightbox()"></button>
+        <button class="plusX plusX-cancel" onclick="openInfo()"></button>
+        <div id="imageModal" class="imageModal">
+            <b class="lightBoxTitle"></b>
+        </div>
+        <div class="lightboxContent">
+            <div class="lightboxSlide" data-title="Orohsco" data-desc="Illustrated by Sarahsk, daughter of Mhoroa. Note inaccuracies of portraying Void-dwelling creatures in physical form.">
+                <img src="/assets/misc/hclogo.png" class="lightboxImg">
+            </div>
+            <div class="lightboxSlide" data-title="Morohborr" data-desc="Illustrated by Sarahsk, daughter of Mhoroa">
+                <img src="/assets/misc/hclogo.png" class="lightboxImg">
+            </div>
+            <div class="lightboxSlide" data-title="Spherewalker" data-desc="Illustrated by Sarahsk, daughter of Mhoroa. Note inaccuracies of portraying Void-dwelling creatures in physical form.">
+                <img src="/assets/misc/hclogo.png" class="lightboxImg">
+            </div>
+            <a class="lightboxPrev" onclick="incrementSlide(-1)"><-</a>
+            <a class="lightboxNext" onclick="incrementSlide(1)">-></a>
+            <div class="lightboxCaptionContainer">
+                <p id="lightboxCaption"></p>
+            </div>
+            <div class="lightboxThumbnailContainer">
+                <img src="/assets/misc/hclogo.png" class="lightboxThumbnail" onclick="setSlide(1);">
+            </div>
+            <div class="lightboxThumbnailContainer">
+                <img src="/assets/misc/hclogo.png" class="lightboxThumbnail" onclick="setSlide(2);">
+            </div>
+        </div>
     </div>
 </div>
 <div class="navbar" id="footer">

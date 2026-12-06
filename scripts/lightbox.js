@@ -9,6 +9,8 @@ var imageModal = document.getElementById("imageModal");
 var imageModalOpen = false;
 var doNotClose = [...lightboxImgs, ...lightboxThumbnails, ...lightboxPrevs, ...lightboxNexts, ...closeLightboxes, ...plusXs]
 
+var lightboxOpen = false;
+
 globalThis.openLightbox = function() {
     for (i = 0; i < lightboxes.length; i++) {
         lightboxes[i].style.display = "block";
@@ -36,10 +38,12 @@ document.addEventListener('keydown', (event) => {
 });
 
 document.addEventListener('keydown', (event) => {
-    if (event.key === 'ArrowLeft') {
-      incrementSlide(-1);
-    } else if (event.key === 'ArrowRight') {
-      incrementSlide(1);
+    if (lightboxOpen) {
+        if (event.key === 'ArrowLeft') {
+        incrementSlide(-1);
+        } else if (event.key === 'ArrowRight') {
+        incrementSlide(1);
+        }
     }
 });
 
@@ -48,6 +52,7 @@ function closeLightbox() {
     for (i = 0; i < lightboxes.length; i++) {
         lightboxes[i].style.display = "none";
     }
+    lightboxOpen = false;
 }
 
 function openInfo() {
@@ -60,9 +65,6 @@ function openInfo() {
     }
 }
 
-var slideIndex = 1;
-showSlide(slideIndex);
-
 function incrementSlide(n) {
   showSlide(slideIndex += n);
 }
@@ -72,6 +74,7 @@ globalThis.setSlide = function(n) {
 }
 
 function showSlide(n) {
+  lightboxOpen = true;
   var toRemove = imageModal.querySelectorAll('.lightboxParagraph');
   toRemove.forEach(child => child.remove());
   var i;

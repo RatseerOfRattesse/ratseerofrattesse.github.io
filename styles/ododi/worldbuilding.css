@@ -16,6 +16,9 @@
 
 .loreIntro {
     margin: 5vh 15vw;
+    @media (max-width: 1440px) {
+        flex-direction: column;
+    }
 }
 
 .loreArticleDesc {

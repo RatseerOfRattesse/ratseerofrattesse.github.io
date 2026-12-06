@@ -35,7 +35,6 @@ if (plusXs != null) {
 var admonitions = document.querySelectorAll('.admonition');
 if (admonitions != null) {
   for(i=0; i<=admonitions.length-1; i++) {
-    console.log(admonitions[i].getAttribute("data-text"));
     admonitions[i].insertAdjacentHTML('afterbegin', `<p class="admonitionContent">${admonitions[i].getAttribute("data-text")}</p>`);
   }
 }
