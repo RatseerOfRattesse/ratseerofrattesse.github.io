@@ -7,7 +7,7 @@ Built in IntelliJ because I know the keyboard shortcuts and don't wanna install 
 Here's a few screenies for the reviewers.
 
 This Week: The Interdasannal Bestiary
-TODO ADD SCREENSHOT
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/538a76dd-c942-456c-bd57-95a5ec359205" />
 
 Built previously with Material for MkDocs and currently undergoing a revamp using pure CSS/HTML/JS. For the like five people who saw it, the old site is defunct and will not be coming back. Its files may still be viewed in the 'old' folder of the repo root. The ODODIWiki site is still up at its usual URL, and its repo is public per usual. It will probably also be archived.
 
