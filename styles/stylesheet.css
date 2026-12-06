@@ -18,7 +18,7 @@ body {
     color: #e0def4;
     position: relative;
     margin: 0;
-    overflow-x: hidden;
+    overflow-x: clip;
     font-size: 1.5vh;
 }
 
@@ -166,6 +166,9 @@ button:hover {
     font-size: 5vh;
     line-height: 0.5;
     margin: 0;
+    @media (max-width: 1440px) {
+        font-size: 3vh;
+    }
 }
 
 .emphasizedMargin {
@@ -175,6 +178,9 @@ button:hover {
     font-size: 5vh;
     line-height: 0.5;
     margin: 1vw 0vw 3vw 0vw;
+    @media (max-width: 1440px) {
+        font-size: 3vh;
+    }
 }
 
 
@@ -185,6 +191,9 @@ button:hover {
     font-size: 5vh;
     line-height: 1;
     margin: -1vw 0vw;
+    @media (max-width: 1440px) {
+        font-size: 3vh;
+    }
 }
 
 .noItalic {
@@ -227,7 +236,7 @@ button:hover {
     margin: 0 20vw;
     padding: 1vw 2vw;
     @media (max-width: 1440px) {
-        margin: 10vw;
+        margin: 5vw;
         padding: 2vw;
     }
 }
@@ -240,7 +249,7 @@ button:hover {
 
 .alignedRuneColumnRight {
     @media (max-width: 1440px) {
-        height: 40vh;
+        height: 20vh;
         margin-right: 2vw;
         margin-left: -5vw;
     }
@@ -248,7 +257,7 @@ button:hover {
 
 .alignedRuneColumnLeft {
     @media (max-width: 1440px) {
-        height: 40vh;
+        height: 20vh;
         margin-right: -5vw;
         margin-left: 2vw;
     }
@@ -256,7 +265,7 @@ button:hover {
 
 .alignedRuneColumn {
     @media (max-width: 1440px) {
-        height: 40vh;
+        height: 20vh;
     }
 }
 
@@ -322,6 +331,9 @@ button:hover {
             position:relative;
             color: #eb6f92;
             text-decoration: underline;
+            @media (max-width: 1440px) {
+                font-size: 2vh;
+            }
         }
         .subNavbar {
             -webkit-animation: navSubBarEmerge 0.8s ease-in-out forwards;
@@ -376,19 +388,18 @@ button:hover {
     position: fixed;    
     z-index: 1000;
     @media (max-width: 1440px) {
-        padding: 0 0;
+        width: 100vw;
+        padding: 0 3vw;
         .navActive {
             .navPath {
                 font-size: 2vw;
             }
             .navPathMain {
-                font-size: 3vw;
+                font-size: 3vh;
             }
         }
         .navLogo {
-            width: 12vw;
-            display: inline;
-            margin: 1vw;
+            display: none;
         }
         .navElement {
             .navLink {
@@ -637,6 +648,9 @@ code {
     color: transparent;
     writing-mode: vertical-rl;
     text-orientation: upright;
+    @media (max-width: 1440px) {
+        display: none;
+    }
 }
 
 .pfp {

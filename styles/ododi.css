@@ -49,6 +49,9 @@
 .pitchImage {
     width: 40vw;
     margin: 0 auto;
+    @media (max-width: 1440px) {
+        width: 60vw;
+    }
 }
 
 
@@ -165,4 +168,15 @@ webcomicButton {
 
 .bioLeft {
     margin-right: 1vw;
+    p {
+        @media (max-width: 1440px) {
+            display: none;
+        }
+    }
+    h1 {
+        @media (max-width: 1440px) {
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+        }
+    }
 }
