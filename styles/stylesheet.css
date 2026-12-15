@@ -1453,6 +1453,9 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         }
     }
 }
+
+/* Admonition stuff, add more types or smthn */
+
 .admonition::before {
     font-size: 5vh;
     margin: auto 1vh;
@@ -1487,4 +1490,24 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 .warning::before{
     content: "!";
     background-color: hsla(35deg 88% 72% / 0.2);
+}
+
+
+
+.addMargin {
+    margin-top: 5vh;
+}
+
+.tableRow {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.tableItem {
+    border: 1px solid #eb6f92;
+    padding: 0 1vh;
+    text-align: center;
+    align-content: center;
 }

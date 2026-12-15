@@ -39,6 +39,96 @@ if (admonitions != null) {
   }
 }
 
+var tables = document.querySelectorAll('.table');
+alignTables();
+
+window.addEventListener("resize", () => {
+  console.log(`Width: ${window.innerWidth}, Height: ${window.innerHeight}`);
+  alignTables();
+});
+
+function alignTables() {
+  if (tables != null) {
+    var largest = 0;
+    var maxChars = 12;
+    var largestItem;
+    for(i=0; i<=tables.length-1; i++) {
+      var table = tables[i];
+      for(j=0; j<=table.children.length-1; j++) {
+        var row = table.children[j];
+        for(k=0; k<=row.children.length-1; k++) {
+          var item = row.children[k];
+
+          var textCont = item.innerText.replaceAll("\n", "");
+          var sample = textCont.slice(0, maxChars)
+
+          if (sample.length >= maxChars) {
+            var text = "";
+            var words = textCont.split(" ");
+            var currentLength = 0;
+            for(l=0; l<=words.length-1; l++) {
+              if (currentLength < maxChars) {
+                currentLength += words[l].length;
+                text += words[l] + " ";
+              } else {
+                currentLength = 0
+                currentLength += words[l].length;
+                text += "\n" + words[l] + " ";
+              }
+              //console.log(words[l] + " " + currentLength)
+            }
+            item.innerText = text;
+          }
+        
+          item.style.width = `unset`;
+          var width = (item.getBoundingClientRect().width / document.documentElement.clientWidth) * 100;
+          if (width > largest) {
+            largest = width;
+            largestItem = item;
+          }
+
+          if (largestItem.innerText != "") {
+            var temp = largestItem.innerText.split("\n")[0].length;
+            //  console.log(temp)
+            if (temp > maxChars && temp < 24) {
+              maxChars = temp;
+            }
+          }
+          
+          if (j == 0) {
+            item.style.borderTop = `none`;
+            item.style.color = `#eb6f92`;
+          } else if (j == table.children.length-1) {
+            item.style.borderBottom = `none`;
+          } else if (k == 0) {
+            item.style.borderLeft = `none`;
+            item.style.color = `#eb6f92`;
+            console.log(item.innerText)
+          } else if (k == row.children.length-1) {
+            item.style.borderRight = `none`;
+          } 
+
+          if (j == 0 || k == 0) {
+            item.style.color = `#eb6f92`;
+          }
+        }
+      }
+    }
+
+    for(i=0; i<=tables.length-1; i++) {
+      var table = tables[i];
+      for(j=0; j<=table.children.length-1; j++) {
+        var row = table.children[j];
+        for(k=0; k<=row.children.length-1; k++) {
+          var item = row.children[k];
+          item.style.width = `${largest}vw`
+        }
+      }
+    }
+  }
+}
+
+
 //FOLLOWING CODE AND COMMENT PROVIDED BY MICHAEL WENDER https://gist.github.com/mwender/6e9391db550102508a7f2db08d215599
 /**
  * Obfuscates email addresses in 'mailto' links to protect them from spam bots.
