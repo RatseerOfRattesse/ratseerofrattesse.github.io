@@ -26,3 +26,12 @@
         display: none;
     }
 }
+
+.spoilerWarning {
+    font-size: 3vh;
+    text-wrap: nowrap;
+    justify-content: center;
+    @media (max-width: 1440px) {
+        width: 100%;
+    }
+}

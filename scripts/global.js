@@ -1,3 +1,16 @@
+let lastScrollY = window.scrollY;
+const navbar = document.getElementsByClassName("navbar")[0];
+
+window.addEventListener("scroll", () => {
+  const currentScrollY = window.scrollY;
+
+  if (currentScrollY > lastScrollY && currentScrollY > 60) {
+    navbar.style.transform = `translateY(-100%)`;
+  } else {
+    navbar.style.transform = `unset`;
+  }
+})
+
 var mainModal = document.getElementById("mainModal");
 var closeButton = document.getElementsByClassName("closeModal")[0];
 
@@ -43,11 +56,12 @@ var tables = document.querySelectorAll('.table');
 alignTables();
 
 window.addEventListener("resize", () => {
-  console.log(`Width: ${window.innerWidth}, Height: ${window.innerHeight}`);
+  //console.log(`Width: ${window.innerWidth}, Height: ${window.innerHeight}`);
   alignTables();
 });
 
 function alignTables() {
+  //console.log("aligning");
   if (tables != null) {
     var largest = 0;
     var maxChars = 12;
@@ -59,7 +73,7 @@ function alignTables() {
         for(k=0; k<=row.children.length-1; k++) {
           var item = row.children[k];
 
-          var textCont = item.innerText.replaceAll("\n", "");
+          var textCont = item.innerText.replaceAll("\n", " ");
           var sample = textCont.slice(0, maxChars)
 
           if (sample.length >= maxChars) {
@@ -90,7 +104,7 @@ function alignTables() {
           if (largestItem.innerText != "") {
             var temp = largestItem.innerText.split("\n")[0].length;
             //  console.log(temp)
-            if (temp > maxChars && temp < 24) {
+            if (temp > maxChars && temp < 16) {
               maxChars = temp;
             }
           }
@@ -103,7 +117,6 @@ function alignTables() {
           } else if (k == 0) {
             item.style.borderLeft = `none`;
             item.style.color = `#eb6f92`;
-            console.log(item.innerText)
           } else if (k == row.children.length-1) {
             item.style.borderRight = `none`;
           } 

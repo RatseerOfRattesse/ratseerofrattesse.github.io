@@ -41,13 +41,29 @@ const messages = [
     "you are swimming in dumpling soup",
     "chimp, logs please",
     "the page is a few steps weg of here",
-    "there will be no nibbana",
     "bear put this in",
-    "its been 40 years dr tereshkov, the place has changed",
+    "its been 40 years dr tereshkov",
     "this page got bivniked",
     "the stoyanium's all gone",
     "'im gonna make a website that 404s all the time,' said bear",
-    "goose said 'dont put that in'"
+    "goose said 'dont put that in'",
+    "you woke up from 5000 year nap and everyone you know is fucking dead",
+    "did you check under the lake with the scar on it",
+    "i've deicided to not find this page",
+    "evanesco",
+    "asher, which crystal key leads to the page?",
+    "this page went to the staircase",
+    "commander verpyne! what do we do? all the pages are offline!!!",
+    "imagine a large circular hole right here",
+    "'youll find it on the aphelion'",
+    "sohmone disappeared this page",
+    "150 years and you couldn't find a single prime page??!",
+    "did you check the trapdoor with the gloves on it",
+    "where does that telephone line lead?",
+    "poor page got hit by a splice fissure",
+    "really pondering where this one went",
+    "i think i left the html on the crucifix, plug it in here...",
+    "this page didn't make it into the kungshall servers"
 ];
 
 const randomText = Math.floor(Math.random() * messages.length);

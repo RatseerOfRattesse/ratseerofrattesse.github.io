@@ -19,7 +19,7 @@ body {
     position: relative;
     margin: 0;
     overflow-x: clip;
-    font-size: 1.5vh;
+    font-size: 2vh;
 }
 
 i {
@@ -387,6 +387,7 @@ button:hover {
     top: 0;
     position: fixed;    
     z-index: 1000;
+    transition: transform 0.3s ease-in-out;
     @media (max-width: 1440px) {
         width: 100vw;
         padding: 0 3vw;
@@ -1443,7 +1444,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     border-radius: 10px;
     display: flex;
     .admonitionContent {
-        padding: 0.5vh;
+        padding: 2vh;
         border-radius: 10px;
         background-color: inherit;
     }
@@ -1498,6 +1499,12 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     margin-top: 5vh;
 }
 
+.table {
+    background-color: hsla(189deg 43% 73% / 0.05);
+    padding: 1vh;
+    border-radius: 10px;
+}
+
 .tableRow {
     display: flex;
     list-style-type: none;
@@ -1507,6 +1514,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 .tableItem {
     border: 1px solid #eb6f92;
+    border-radius: 10px;
     padding: 0 1vh;
     text-align: center;
     align-content: center;
