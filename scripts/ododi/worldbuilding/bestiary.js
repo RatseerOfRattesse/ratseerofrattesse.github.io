@@ -42,7 +42,7 @@ function showBestiarySlide(n) {
 }
 
 function savePage(n) {
-  navigator.clipboard.writeText("http://ratseerofrattesse.github.io/ododi/worldbuilding/spoiler2/bestiary.html#" + n).then(
+  navigator.clipboard.writeText("http://ratseerofrattesse.github.io/ododi/worldbuilding/spoiler1/bestiary.html#" + n).then(
     async () => {
       copyButton.classList.add('active');
       copyButton.children[0].innerText = "Link copied."
@@ -51,7 +51,7 @@ function savePage(n) {
     },
     async () => {
       copyButton.classList.add('active');
-      copyButton.children[0].innerText = "Could not copy to clipboard! Use http://ratseerofrattesse.github.io/ododi/worldbuilding/spoiler2/bestiary.html#" + n + " instead."
+      copyButton.children[0].innerText = "Could not copy to clipboard! Use http://ratseerofrattesse.github.io/ododi/worldbuilding/spoiler1/bestiary.html#" + n + " instead."
       await wait(2000);
       copyButton.classList.remove('active');
     },
