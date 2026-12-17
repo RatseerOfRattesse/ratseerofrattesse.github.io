@@ -9,6 +9,7 @@ a {
 
 .worldbuildingParagraph {
     background: #fff9ea;
+    border: 0.2rem solid #9bcaca;
 }
 
 .pageContainer b, .pageContainer i {

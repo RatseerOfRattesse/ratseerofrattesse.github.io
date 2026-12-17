@@ -1,0 +1,158 @@
+body {
+    background: url("/assets/img/misc/ododi/worldbuilding/udt/wallpaper.png");
+    background-size: 98px 49px;
+}
+
+a {
+    color: #9bcaca;
+}
+
+.small {
+    color: #9bcaca;
+}
+
+.alignedDivider {
+    border-left: 2px solid #9bcaca;
+}
+
+.worldbuildingParagraph {
+    background: #7b75a6;
+    border: 0.2rem solid #a79196;
+}
+
+.pageContainer b, .pageContainer i {
+    color: #524f67;
+}
+
+.pageContainer {
+    position: relative;
+}
+
+.pageOverlay {
+    position: absolute;
+    left: 10vw;
+    z-index: 1;
+    width: 75%;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+.pageText {
+    .imageBoxImage {
+        background-color: #a79196;
+    }
+    .imageBox {
+        background-color: #a79196;
+        p {
+            color: #a94521;
+        }
+    }
+}
+
+.part1, .part2, .part3, .part4, .part5, .part6, .part7, .part8 {
+    padding: 3vh 10vh;
+    margin: 0 15vw;
+    border: 0.2rem solid #a79196;
+    @media (max-width: 1440px) {
+        padding: 0 8vw;
+        margin: 0 5vw;
+    }
+}
+
+.noBottomBorder {
+    border-bottom: 0;
+}
+
+.noTopBorder {
+    border-top: 0;
+}
+
+.part1, .part3, .part5, .part7 {
+    background: #7b75a6;
+}
+
+.part2, .part4, .part6, .part8 {
+    background-color: #a79196;
+    b {
+        color: #908caa;
+    }
+    .imageBoxImage {
+        background-color: #d4c5a8;
+    }
+    .imageBox {
+        background-color: #d4c5a8;
+        p {
+            color: #a94521;
+        }
+    }
+}
+
+.alignedArticleLeft {
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+    @media (max-width: 1440px) {
+        flex-direction: column;
+    }
+}
+
+.alignedArticleRight {
+    display: flex;
+    align-items: center;
+    text-align: right;
+    gap: 2vw;
+    @media (max-width: 1440px) {
+        flex-direction: column;
+    }
+}
+
+.tooltip, .bigTooltip {
+    color: #31748f;
+}
+
+.imageBox {
+    margin: 1vh 0;
+    padding: 1vw;
+    font-size: 1.5vh;
+    text-align: center;
+    .small {
+        font-size: 1vh;
+    }
+}
+
+.imageBoxImage {
+    width: 15vw;
+    @media (max-width: 1440px) {
+        width: 40vw;
+    }
+}
+
+.title1 {
+    font-size: 3em;
+    line-height: 0.8;
+    margin-bottom: 1vh;
+}
+
+.title2 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1em;
+    line-height: 0.5;
+    margin-bottom: 3vh;
+}
+
+#titleText {
+    text-align: center;
+}
+
+.footnote.active {
+    background-color: #a79196;
+}
+
+.overlayButton {
+    background-color: #a79196;
+}
+
+hr {
+    background-color: #9bcaca;
+}
