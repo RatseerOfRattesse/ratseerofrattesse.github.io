@@ -46,10 +46,12 @@ body {
 }
 
 .pageContainer {
+    gap: 1vw;
     display: flex;
     margin: 0 15vw;
     @media (max-width: 1440px) {
         margin: 0 5vw;
+        flex-direction: column;
     }
 }
 
@@ -61,6 +63,15 @@ body {
     .imageBoxImage, .imageBox {
         background-color: var(--body);
     }
+    b, i {
+        color: var(--emphasis);
+    }
+}
+
+.container {
+    display: block;
+    position: relative;
+    border: 0.2rem solid var(--accent);
     b, i {
         color: var(--emphasis);
     }

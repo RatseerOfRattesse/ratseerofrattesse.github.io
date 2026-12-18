@@ -4,11 +4,13 @@ body {
     --accent: #9bcaca;
     --body: #a79196;
     --alt: #7b75a6;
+    --text: #e0def4;
+    --alttext: #e0def4;
     --emphasis: #f6c177;
 }
  
 .title1 {
-    font-size: 3em;
+    font-size: 2em;
     line-height: 0.8;
     margin-bottom: 1vh;
 }
@@ -23,4 +25,31 @@ body {
 
 #titleText {
     text-align: center;
+}
+
+
+.toc {  
+    z-index: 3;
+    padding: 3vh 1vh;
+    position: sticky;
+    top: 1vh;
+    align-self: flex-start;
+    background-color: var(--alt);
+    @media (max-width: 1440px) {
+        font-size: 2vh;
+        padding: 0 1vh;
+        width: 100%;
+    }
+    .toctitle {
+        @media (max-width: 1440px) {
+            display: none;
+        }
+    }
+}
+
+.imageBoxImage {
+    width: 10vw;
+    @media (max-width: 1440px) {
+        width: 40vw;
+    }
 }
