@@ -1,3 +1,12 @@
+body {
+    --accent: #eb6f92;
+    --body: #e0def4;
+    --alt: #26233a;
+    --text: #908caa;
+    --emphasis: #908caa;
+    --alttext: #6e6a86;
+}
+
 .intro {
     margin-top: 5vh;
 }
@@ -34,4 +43,111 @@
     @media (max-width: 1440px) {
         width: 100%;
     }
+}
+
+.pageContainer {
+    display: flex;
+    margin: 0 15vw;
+    @media (max-width: 1440px) {
+        margin: 0 5vw;
+    }
+}
+
+.articleContainer {
+    display: block;
+    width: 100%;
+    position: relative;
+    border: 0.2rem solid var(--accent);
+    .imageBoxImage, .imageBox {
+        background-color: var(--body);
+    }
+    b, i {
+        color: var(--emphasis);
+    }
+}
+
+.alignedArticleLeft, .alignedArticleRight, .alignedArticle {
+    padding: 3vh 10vh;
+    @media (max-width: 1440px) {
+        padding: 0 8vw;
+    }
+}
+
+.imageBox {
+    margin: 1vh 0;
+    padding: 1vw;
+    font-size: 1.5vh;
+    text-align: center;
+    .small {
+        font-size: 1vh;
+    }
+}
+
+.imageBoxImage {
+    width: 15vw;
+    @media (max-width: 1440px) {
+        width: 40vw;
+    }
+}
+
+a {
+    color: var(--accent);
+}
+
+.small {
+    color: var(--emphasis);
+}
+
+.alignedDivider {
+    border-left: 2px solid var(--accent);
+}
+
+.worldbuildingParagraph {
+    background: var(--alt);
+    border: 0.2rem solid var(--accent);
+}
+
+#part1, #part3, #part5, #part7 {
+    background: var(--alt);
+    color: var(--text);
+    .imageBox {
+        color: var(--alttext);
+    }
+}
+
+#part2, #part4, #part6, #part8 {
+    background-color: var(--body);
+    color: var(--alttext);
+    .imageBoxImage, .imageBox {
+        background-color: var(--alt);
+    }
+}
+
+.tooltip, .bigTooltip {
+    color: var(--emphasis);
+}
+
+.footnote {
+    color: var(--emphasis);
+}
+
+.footnote.active {
+    background-color: var(--body);
+}
+
+.overlayButton {
+    background-color: var(--body);
+}
+
+hr {
+    background-color: var(--accent);
+}
+
+.pageOverlay {
+    position: absolute;
+    left: 10vw;
+    z-index: 1;
+    width: 75%;
+    object-fit: contain;
+    pointer-events: none;
 }

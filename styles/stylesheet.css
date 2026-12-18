@@ -1152,6 +1152,25 @@ img.lightboxCapable {
     padding-top: 0;
 }
 
+.alignedArticleLeft {
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+    @media (max-width: 1440px) {
+        flex-direction: column;
+    }
+}
+
+.alignedArticleRight {
+    display: flex;
+    align-items: center;
+    text-align: right;
+    gap: 2vw;
+    @media (max-width: 1440px) {
+        flex-direction: column;
+    }
+}
+
 .alignedDivider {
     border-left: 2px solid #eb6f92;
     height: 10vh;
