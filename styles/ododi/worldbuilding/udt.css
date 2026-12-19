@@ -70,3 +70,15 @@ body {
     --tabNavBG: var(--alt);
     --tabEmphasis: var(--text);
 }
+
+
+.alignedArticleLeft, .alignedArticleRight, .alignedArticle {
+    flex-direction: column;
+}
+
+.imageBoxImage {
+    width: 40vw;
+    @media (max-width: 1440px) {
+        width: 80vw;
+    }
+}

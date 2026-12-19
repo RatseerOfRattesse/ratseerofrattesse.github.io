@@ -79,6 +79,7 @@ body {
 
 .alignedArticleLeft, .alignedArticleRight, .alignedArticle {
     padding: 3vh 10vh;
+    text-indent: 20px;
     @media (max-width: 1440px) {
         padding: 0 8vw;
     }

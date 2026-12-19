@@ -1566,6 +1566,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
             border: 2px solid var(--tabAccent);
             background-color: var(--tabNavBG);
         }
+        text-indent: 0;
     }
 
     .tabPage {
@@ -1576,6 +1577,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         padding: 1vh;
         -webkit-animation: tabFade 0.8s ease-in-out forwards;
         animation: tabFade 0.8s ease-in-out forwards;
+        text-indent: 0;
     }
 }
 
