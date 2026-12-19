@@ -6,7 +6,7 @@ body {
     --alt: #7b75a6;
     --text: #e0def4;
     --alttext: #e0def4;
-    --emphasis: #f6c177;
+    --emphasis: #fee5c1;
 }
  
 .title1 {
@@ -52,4 +52,21 @@ body {
     @media (max-width: 1440px) {
         width: 40vw;
     }
+}
+
+
+.tabContainer1 {
+    --tabAccent: var(--accent);
+    --tabBG: var(--alt);
+    --tabNavAccent: var(--emphasis);
+    --tabNavBG: var(--body);
+    --tabEmphasis: var(--text);
+}
+
+.tabContainer2 {
+    --tabAccent: var(--accent);
+    --tabBG: var(--body);
+    --tabNavAccent: var(--emphasis);
+    --tabNavBG: var(--alt);
+    --tabEmphasis: var(--text);
 }

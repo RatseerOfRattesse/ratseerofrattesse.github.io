@@ -1538,3 +1538,69 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     text-align: center;
     align-content: center;
 }
+
+
+.tabContainer {
+    --tabAccent: #ebbcba;
+    --tabBG: #26233a;
+    --tabNavAccent: #eb6f92;
+    --tabNavBG: #1f1d2e;
+    --tabEmphasis: #908caa;
+    text-align: left;
+    .tabNav {
+        width: 100%;
+        display: flex;
+        .tabNavButton {
+            border: 2px solid var(--tabNavAccent);
+            border-top-right-radius: 10px;
+            border-top-left-radius: 10px;
+            background-color: var(--tabNavBG);
+            padding: 0.5vh;
+            line-height: 0.8;
+            cursor: pointer;
+            font-family: 'Courier New';
+            font-size: 1.5vh;
+            color: var(--tabEmphasis);
+        }
+        .tabNavButton.active {
+            border: 2px solid var(--tabAccent);
+            background-color: var(--tabNavBG);
+        }
+    }
+
+    .tabPage {
+        border: 2px solid var(--tabAccent);
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        background-color: var(--tabBG);
+        padding: 1vh;
+        -webkit-animation: tabFade 0.8s ease-in-out forwards;
+        animation: tabFade 0.8s ease-in-out forwards;
+    }
+}
+
+@-webkit-keyframes tabFade {
+  0% {
+    -webkit-transform: translateY(25px);
+            transform: translateY(25px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateY(0);
+            transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes tabFade {
+  0% {
+    -webkit-transform: translateY(25px);
+            transform: translateY(25px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateY(0);
+            transform: translateY(0);
+    opacity: 1;
+  }
+}

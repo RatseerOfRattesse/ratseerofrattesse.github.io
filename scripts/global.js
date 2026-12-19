@@ -1,3 +1,4 @@
+// NAVBAR RETRACTION
 let lastScrollY = window.scrollY;
 const navbar = document.getElementsByClassName("navbar")[0];
 
@@ -11,6 +12,7 @@ window.addEventListener("scroll", () => {
   }
 })
 
+// UNFINISHED MODAL
 var mainModal = document.getElementById("mainModal");
 var closeButton = document.getElementsByClassName("closeModal")[0];
 
@@ -36,6 +38,7 @@ document.addEventListener('keydown', (event) => {
     }
 });
 
+// Funky thing that goes from + to x
 var plusXs = document.querySelectorAll('.plusX');
 if (plusXs != null) {
   for(i=0; i<=plusXs.length-1; i++) {
@@ -45,6 +48,7 @@ if (plusXs != null) {
   }
 }
 
+// Admonition constructor
 var admonitions = document.querySelectorAll('.admonition');
 if (admonitions != null) {
   for(i=0; i<=admonitions.length-1; i++) {
@@ -52,6 +56,39 @@ if (admonitions != null) {
   }
 }
 
+// Tab behaviour
+var tabContainers = document.querySelectorAll('.tabContainer');
+if (tabContainers != null) {
+  for(i=0; i<=tabContainers.length-1; i++) {
+    var pages = tabContainers[i].children[1];
+    for(j=1; j<=pages.children.length-1; j++) {
+      var page = pages.children[j];
+      page.style.display = `none`;
+    }
+
+    var buttons = tabContainers[i].children[0];
+    buttons.children[0].classList.add(`active`);
+  }
+}
+
+function openTab(container, pageID) {
+  var pages = tabContainers[container].children[1];
+  for(i=0; i<=pages.children.length-1; i++) {
+    var page = pages.children[i];
+    page.style.display = `none`;
+  }
+  pages.children[pageID].style.display = `block`;
+
+  
+  var buttons = tabContainers[container].children[0];
+  for(i=0; i<=buttons.children.length-1; i++) {
+    var button = buttons.children[i];
+    button.classList.remove(`active`);
+  }
+  buttons.children[pageID].classList.add(`active`);
+}
+
+// Table text justification
 var tables = document.querySelectorAll('.table');
 alignTables();
 
