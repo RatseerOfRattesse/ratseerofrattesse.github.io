@@ -5,7 +5,7 @@ const navbar = document.getElementsByClassName("navbar")[0];
 window.addEventListener("scroll", () => {
   const currentScrollY = window.scrollY;
 
-  if (currentScrollY > lastScrollY && currentScrollY > 60) {
+  if (currentScrollY > lastScrollY && currentScrollY > 5) {
     navbar.style.transform = `translateY(-100%)`;
   } else {
     navbar.style.transform = `unset`;
