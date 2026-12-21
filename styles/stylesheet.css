@@ -47,7 +47,7 @@ hr {
     background-color: #6e6a86;
 }
 
-p a:hover, li a:hover {
+p a:hover:not(.footnoteLink), li a:hover:not(.footnoteLink) {
     display: inline-block;
     transform: scale(1.1);
     z-index: 1;
@@ -1284,7 +1284,7 @@ img.lightboxCapable {
     font-family: "Notable";
 }
 
-.footnoteLink {
+.footnoteLink:hover {
     cursor: pointer;
 }
 

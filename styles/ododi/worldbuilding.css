@@ -163,3 +163,7 @@ hr {
     object-fit: contain;
     pointer-events: none;
 }
+
+.overlayButton {
+    background-color: var(--accent);
+}
