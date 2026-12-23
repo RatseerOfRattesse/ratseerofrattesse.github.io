@@ -1,3 +1,6 @@
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const isDesktop = window.matchMedia("(min-width: 768px)").matches;
+
 // NAVBAR RETRACTION
 let lastScrollY = window.scrollY;
 const navbar = document.getElementsByClassName("navbar")[0];
@@ -178,6 +181,73 @@ function alignTables() {
   }
 }
 
+//Drag scroll for scroll boxes
+if (isDesktop) {
+    const script = document.createElement('script');
+    script.src = "/scripts/global_desktop.js";
+    script.defer = true;
+    document.head.appendChild(script);
+}
+
+//Interactable scene tech
+var sceneButtons = document.querySelectorAll('.sceneButton');
+if (sceneButtons != null) {
+  for(i=0; i<=sceneButtons.length-1; i++) {
+    let sceneButton = sceneButtons[i];
+    sceneButton.onmousedown = (event) => {
+      let button = sceneButton;
+      window.interactWithScene(button.parentElement.getAttribute("id"));
+    }
+  }
+}
+
+function interactWithScene(id) {
+  switch (id.split("_")[0]) {
+    case "text":
+      playSceneText(id);
+      break;
+    case "animate":
+      animateScene(id);
+      break;
+    default:
+      window.handleScene(id);
+      break;
+  }
+}
+
+const dialoguePortraits = {
+  "ari": "assets/img/misc/ododi/portraits/ari.png",
+  "bia": "assets/img/misc/ododi/portraits/bia.png",
+  "lloyd": "assets/img/misc/ododi/portraits/lloyd.png",
+  "rosa": "assets/img/misc/ododi/portraits/rosa.png",
+  "dan": "assets/img/misc/ododi/portraits/dan.png",
+  "noka": "assets/img/misc/ododi/portraits/noka.png",
+  "arodorros": "assets/img/misc/ododi/portraits/arodorros.png",
+  "castell": "assets/img/misc/ododi/portraits/castell.png",
+  "halos": "assets/img/misc/ododi/portraits/halos.png",
+  "idi0cy": "assets/img/misc/ododi/portraits/idi0cy.png"
+};
+
+function playSceneText(id) {
+  let element = document.getElementById(id);
+  let author = element.getAttribute("data-scene-author");
+  if (author) {
+    console.log(dialoguePortraits[author]);
+  }
+  let html = element.getAttribute("data-scene-text");
+  console.log(author + " : " + html);
+}
+
+async function animateScene(id) {
+  let element = document.getElementById(id);
+  let img = element.children[1];
+  let rate = element.getAttribute("data-scene-animrate");
+  let frames = element.getAttribute("data-scene-animframes").split(":");
+  for (i=0; i<=frames.length-1; i++){
+    wait(parseInt(rate));
+    img.src = frames[i];
+  }  
+}
 
 //FOLLOWING CODE AND COMMENT PROVIDED BY MICHAEL WENDER https://gist.github.com/mwender/6e9391db550102508a7f2db08d215599
 /**

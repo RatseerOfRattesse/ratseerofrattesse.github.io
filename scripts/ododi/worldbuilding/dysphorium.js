@@ -9,7 +9,7 @@ closeButton.onclick = function() {
     blocker.style.display = "none";
 }
 
-const isDesktop = window.matchMedia("(min-width: 1440px)").matches;
+const isDesktop = window.matchMedia("(min-width: 768px)").matches;
 
 if (isDesktop) {
     const script = document.createElement('script');

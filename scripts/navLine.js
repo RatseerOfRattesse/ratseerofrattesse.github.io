@@ -11,7 +11,7 @@ var scrollPercent = scrollableDistance > 0
 
 var indicatorPos = 0;
 
-const isDesktop = window.matchMedia("(min-width: 1440px)").matches;
+const isDesktop = window.matchMedia("(min-width: 768px)").matches;
 
 indicatorPos = 0.4175*scrollPercent;
 if (isDesktop) {

@@ -49,7 +49,7 @@
 .pitchImage {
     width: 40vw;
     margin: 0 auto;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         width: 60vw;
     }
 }
@@ -146,7 +146,7 @@ webcomicButton {
 }
 
 
-@media (max-width: 1440px) {
+@media (max-width: 768px) {
   .masonry { --items: 2 }
 }
 
@@ -167,12 +167,12 @@ webcomicButton {
 .bioLeft {
     margin-right: 1vw;
     p {
-        @media (max-width: 1440px) {
+        @media (max-width: 768px) {
             display: none;
         }
     }
     h1 {
-        @media (max-width: 1440px) {
+        @media (max-width: 768px) {
             writing-mode: vertical-rl;
             text-orientation: upright;
         }

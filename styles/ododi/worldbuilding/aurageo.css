@@ -25,21 +25,21 @@ body {
     width: 50%;
     background: var(--accent);
     padding: 1vw;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         width: 100%;
     }
 }
 
 #titleImg {
     width: 100%;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         margin-left: none;
     }
 }
 
 #titleText {
     width: 50%;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         font-size: 0.9em;
         width: 100%;
     }

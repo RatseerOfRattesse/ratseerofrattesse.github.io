@@ -4,14 +4,14 @@ body {
 
 #layer0 {
     transform:translate3d(-11px, 46px,-1.3px) scale(2.3);
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         transform:translate3d(-11px, 100px,-1.3px) scale(2.3);
         z-index: 0;
     }
 }
 #layer1 {
     transform:translate3d(0, 750px,-.7px) scale(1.7);
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         transform:translate3d(-11px, 450px,-1.3px) scale(2.3);
         z-index: 1;
     }
@@ -24,7 +24,7 @@ body {
         -webkit-mask-size: cover;
         mask-size: cover;
     }
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         transform:translate3d(-11px, 950px,-1.3px) scale(2.3);
         z-index: 2;
     }
@@ -37,7 +37,7 @@ body {
         -webkit-mask-size: cover;
         mask-size: cover;
     }
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         transform:translate3d(-11px, 450px,-1.3px) scale(2.3);
         z-index: 3;
     }
@@ -50,7 +50,7 @@ body {
         -webkit-mask-size: cover;
         mask-size: cover;
     }
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         transform:translate3d(-11px, 650px,-1.3px) scale(2.3);
         z-index: 4;
     }
@@ -77,7 +77,7 @@ body {
 
 .graveyardModal {
     width: 30vw;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         width: 80vw;
         font-size: 2vh;
     }
@@ -90,7 +90,7 @@ body {
     z-index: 2;
     overflow: clip;
     width: 35%;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         padding-top: 20vw;
         place-self: start;
         width: 80vw;

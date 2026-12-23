@@ -35,13 +35,13 @@ body {
     top: 1vh;
     align-self: flex-start;
     background-color: var(--alt);
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         font-size: 2vh;
         padding: 0 1vh;
         width: 100%;
     }
     .toctitle {
-        @media (max-width: 1440px) {
+        @media (max-width: 768px) {
             display: none;
         }
     }
@@ -49,7 +49,7 @@ body {
 
 .imageBoxImage {
     width: 10vw;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         width: 40vw;
     }
 }
@@ -78,7 +78,7 @@ body {
 
 .imageBoxImage {
     width: 40vw;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         width: 80vw;
     }
 }

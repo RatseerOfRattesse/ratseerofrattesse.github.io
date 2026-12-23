@@ -15,7 +15,7 @@ body::before {
 
 .pageContainer {
     display: flex;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         overflow-x: hidden;
     }
 }
@@ -24,7 +24,7 @@ body::before {
     content: "";
     flex-shrink: 0;
     width: 50vw;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         width: 30vw;
     }
 }
@@ -34,7 +34,7 @@ body::before {
     display: block;
     width: 37vw;
     margin: auto;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         display: none;
     }
 }
@@ -44,7 +44,7 @@ body::before {
     z-index: 999;
     position: fixed;
     width: 50vw;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         width: 25vw;
         align-items: center;
         height: 100svh;

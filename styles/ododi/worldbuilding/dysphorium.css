@@ -14,7 +14,7 @@ body {
     z-index: 20;
     position: absolute;
     pointer-events: none;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         display: flex;
         flex-direction: column;
         gap: 400vh;

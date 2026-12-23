@@ -11,10 +11,6 @@ body {
     margin-top: 5vh;
 }
 
-.spoilerDoc {
-    margin: 0 auto;
-}
-
 .transition {
     margin: 5vh 0;
 }
@@ -25,13 +21,13 @@ body {
 
 .loreIntro {
     margin: 5vh 15vw;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         flex-direction: column;
     }
 }
 
 .loreArticleDesc {
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         display: none;
     }
 }
@@ -40,7 +36,7 @@ body {
     font-size: 3vh;
     text-wrap: nowrap;
     justify-content: center;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         width: 100%;
     }
 }
@@ -49,7 +45,7 @@ body {
     gap: 1vw;
     display: flex;
     margin: 0 15vw;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         margin: 0 5vw;
         flex-direction: column;
     }
@@ -80,7 +76,7 @@ body {
 .alignedArticleLeft, .alignedArticleRight, .alignedArticle {
     padding: 3vh 10vh;
     text-indent: 20px;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         padding: 0 8vw;
     }
 }
@@ -97,7 +93,7 @@ body {
 
 .imageBoxImage {
     width: 15vw;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         width: 40vw;
     }
 }

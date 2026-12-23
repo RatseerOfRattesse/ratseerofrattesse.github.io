@@ -3,7 +3,7 @@
     padding-top: 3vh;
     background-color: hsla(247deg 23% 15% / 0.5);
     margin: 5vh 0;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         height: 200vh;
     }
     font-size: 1.5vh;
@@ -20,7 +20,7 @@
     .small {
         color: #e0def4;
     }
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         flex-direction: column;
         padding: 3vh;
     }
@@ -29,7 +29,7 @@
 .bestiaryDivider {
     font-size: 4.5vh;
     line-height: 0;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         display: none;
     }
 }
@@ -44,11 +44,11 @@
     .bestiaryHeader {
         display: flex;
         line-height: 0.5;
-        @media (max-width: 1440px) {
+        @media (max-width: 768px) {
             flex-direction: column;
         }
     }
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         width: 30vh;
     }
     animation: fadeIn 0.5s ease-in-out forwards;
@@ -68,7 +68,7 @@
     justify-content: center;
     width: 30vw;
     height: 78vh;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         width: 30vh;
     }
     font-family: Aubrey;

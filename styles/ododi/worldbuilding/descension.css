@@ -15,7 +15,7 @@ body {
     width: 20vw;
     padding: 0.5vw;
     font-size: 1rem;
-    @media (max-width: 1440px) {
+    @media (max-width: 768px) {
         width: 40vw;
     }
 }
