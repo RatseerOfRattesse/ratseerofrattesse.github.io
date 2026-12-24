@@ -1,6 +1,7 @@
-function handleScene(id) {
-  switch (id) {
+function handleScene(element) {
+  switch (element.getAttribute("id")) {
     default:
-        console.log(id);
+      console.log(element.getAttribute("id"));
+      break;
   }
 }

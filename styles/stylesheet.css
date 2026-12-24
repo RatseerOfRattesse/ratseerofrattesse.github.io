@@ -1620,6 +1620,13 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     cursor: grabbing;
 }
 
+.yScrollBox {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow-y: auto;
+}
+
 .sceneBox {
     scrollbar-width: none;
 }
@@ -1636,6 +1643,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     pointer-events: none;
     height: inherit;
     inset: 0;
+    user-select: none;
 }
 
 .sceneInteractable {
@@ -1650,4 +1658,47 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     z-index: 3;
     place-self: center;
     cursor: pointer;
+}
+
+#sceneText {
+    display: none;
+    background-color: hsla(267, 57%, 78%, 0.5);
+    border-color: #eb6f92;
+    position: fixed;
+    gap: 1vh;
+    width: 95vw;
+    height: 15vh;
+    z-index: 4;
+    padding: 1vh;
+    border-radius: 10px;
+    margin: 1vh auto;
+    animation: fadeInTop 0.8s ease-in-out forwards;
+    transition: all 0.2s ease-in-out;
+    overflow-y: hidden;
+}
+
+#sceneDialogue {
+    color: #e0def4;
+}
+
+#scenePortrait {
+    height: 100%;
+}
+
+#sceneTextBox {
+    padding-bottom: 5vh;
+}
+
+#sceneCharName {
+    font-family: 'Aubrey';
+    font-size: 4vh;
+    line-height: 0;
+    margin: 2vh 0;
+}
+
+.sceneTextHint {
+    font-family: 'Notable';
+    font-size: 1vh;
+    line-height: 0;
+    margin: 0 auto;
 }

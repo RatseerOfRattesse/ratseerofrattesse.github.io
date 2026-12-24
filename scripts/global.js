@@ -12,8 +12,16 @@ window.addEventListener("scroll", () => {
     navbar.style.transform = `translateY(-100%)`;
   } else {
     navbar.style.transform = `unset`;
+    //waitNavbar();
   }
 })
+
+/*
+async function waitNavbar() {
+  await wait(4000);
+  navbar.style.transform = `translateY(-100%)`;
+}
+*/
 
 // UNFINISHED MODAL
 var mainModal = document.getElementById("mainModal");
@@ -190,6 +198,24 @@ if (isDesktop) {
 }
 
 //Interactable scene tech
+const scenes = document.querySelectorAll(".scene")
+const textBox = document.getElementById("sceneText");
+/*
+retractTextBox();
+
+window.addEventListener("scroll", () => {
+  retractTextBox();
+})
+
+function retractTextBox() {
+  if (window.scrollY < 5) {
+    textBox.style.display = `none`;
+  } else {
+    textBox.style.display = `flex`;
+  }
+}
+*/
+
 var sceneButtons = document.querySelectorAll('.sceneButton');
 if (sceneButtons != null) {
   for(i=0; i<=sceneButtons.length-1; i++) {
@@ -201,53 +227,117 @@ if (sceneButtons != null) {
   }
 }
 
+let currentSceneInteractable = null;
 function interactWithScene(id) {
-  switch (id.split("_")[0]) {
-    case "text":
-      playSceneText(id);
-      break;
-    case "animate":
-      animateScene(id);
-      break;
-    default:
-      window.handleScene(id);
-      break;
+  currentSceneInteractable = document.getElementById(id);
+  let type = currentSceneInteractable.getAttribute("data-scene-type");
+
+  let custom = true;
+
+  if (type.includes("text")) {
+    playSceneText();
+    custom = false;
+  }
+  if (type.includes("animate")) {
+    animateScene();
+    custom = false;
+  }
+
+  if (custom) {
+    window.handleScene(currentSceneInteractable);
   }
 }
 
 const dialoguePortraits = {
-  "ari": "assets/img/misc/ododi/portraits/ari.png",
-  "bia": "assets/img/misc/ododi/portraits/bia.png",
-  "lloyd": "assets/img/misc/ododi/portraits/lloyd.png",
-  "rosa": "assets/img/misc/ododi/portraits/rosa.png",
-  "dan": "assets/img/misc/ododi/portraits/dan.png",
-  "noka": "assets/img/misc/ododi/portraits/noka.png",
-  "arodorros": "assets/img/misc/ododi/portraits/arodorros.png",
-  "castell": "assets/img/misc/ododi/portraits/castell.png",
-  "halos": "assets/img/misc/ododi/portraits/halos.png",
-  "idi0cy": "assets/img/misc/ododi/portraits/idi0cy.png"
+  "ari": {
+    img: "/assets/img/misc/ododi/portraits/ari.png",
+    display: "Aryon Hastor"
+  },
+  "bia": {
+    img: "/assets/img/misc/ododi/portraits/bia.png",
+    display: "Bia Hastor"
+  },
+  "lloyd": {
+    img: "/assets/img/misc/ododi/portraits/lloyd.png",
+    display: "Lloyden Limril"
+  },
+  "rosa": {
+    img: "/assets/img/misc/ododi/portraits/rosa.png",
+    display: "Rosalith Verosaven"
+  },
+  "dan": {
+    img: "/assets/img/misc/ododi/portraits/dan.png",
+    display: "Dan Verosaven"
+  },
+  "noka":  {
+    img: "/assets/img/misc/ododi/portraits/noka.png",
+    display: "Noka Acquiesce"
+  },
+  "arodorros":  {
+    img: "/assets/img/misc/ododi/portraits/arodorros.png",
+    display: "Arodorros Nayirah"
+  },
+  "castell": {
+    img: "/assets/img/misc/ododi/portraits/castell.png",
+    display: "Castell"
+  },
+  "halos": {
+    img: "/assets/img/misc/ododi/portraits/halos.png",
+    display: "Halos"
+  },
+  "idi0cy": {
+    img: "/assets/img/misc/ododi/portraits/idi0cy.png",
+    display: "idi0cy"
+  }
 };
 
-function playSceneText(id) {
-  let element = document.getElementById(id);
-  let author = element.getAttribute("data-scene-author");
-  if (author) {
-    console.log(dialoguePortraits[author]);
+const dialogue = document.getElementById("sceneDialogue");
+const portrait = document.getElementById("scenePortrait");
+let sceneTextIteration = 0;
+function playSceneText() {
+  if (currentSceneInteractable != null) {
+    let author = currentSceneInteractable.getAttribute("data-scene-author");
+    if (author) {
+      portrait.src = dialoguePortraits[author].img;
+      dialogue.children[0].innerText = dialoguePortraits[author].display;
+    }
+    let html = currentSceneInteractable.getAttribute("data-scene-text" + sceneTextIteration);
+    if (html != null) {
+      html += `<p class="sceneTextHint">PRESS ENTER TO CONTINUE</p>`;
+      dialogue.children[1].innerHTML = html;
+      sceneTextIteration ++;
+      textBox.style.display = `flex`;
+    } else {
+      sceneTextIteration = 0;
+      currentSceneInteractable = null;
+      textBox.style.display = `none`;
+    }
+  } else {
   }
-  let html = element.getAttribute("data-scene-text");
-  console.log(author + " : " + html);
 }
 
-async function animateScene(id) {
-  let element = document.getElementById(id);
-  let img = element.children[1];
-  let rate = element.getAttribute("data-scene-animrate");
-  let frames = element.getAttribute("data-scene-animframes").split(":");
-  for (i=0; i<=frames.length-1; i++){
-    wait(parseInt(rate));
-    img.src = frames[i];
-  }  
+if (scenes) {
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+        playSceneText();
+    }
+  });
 }
+
+async function animateScene() {
+  if (currentSceneInteractable) {
+    let img = currentSceneInteractable.children[1];
+    let rate = currentSceneInteractable.getAttribute("data-scene-animrate");
+    if (!rate) rate="2000";
+    let frames = currentSceneInteractable.getAttribute("data-scene-animframes").split(":");
+    for (let i=0; i<=frames.length-1; i++){
+      await wait(parseInt(rate));
+      img.src = frames[i];
+    }  
+  }
+}
+
+
 
 //FOLLOWING CODE AND COMMENT PROVIDED BY MICHAEL WENDER https://gist.github.com/mwender/6e9391db550102508a7f2db08d215599
 /**
