@@ -9,6 +9,15 @@ Here's a few screenies for the reviewers.
 This Week: Unidentified Dimensional Transgressors
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/96f6c7dc-5d0f-4778-88c6-a4c4718a4bfe" />
 
+Gallery:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/86601c71-4af2-4fe6-bfb9-28d52e38d276" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/259d906f-233f-4ad1-9cc9-6c03bcf3b63a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ac810207-c109-41df-83b0-0730db512295" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/aaf15ae0-5db8-4ef6-8833-2a38b7b481bd" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/007e0532-6aa7-41d6-a0de-04b822acc073" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c7e5675d-5292-4c83-a395-58c5145d1e20" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bc031b5e-4c32-4e31-a177-1a620b2d3909" />
+
 Built previously with Material for MkDocs and currently undergoing a revamp using pure CSS/HTML/JS. For the like five people who saw it, the old site is defunct and will not be coming back. Its files may still be viewed in the 'old' folder of the repo root. The ODODIWiki site is still up at its usual URL, and its repo is public per usual. It will probably also be archived.
 
 Reference and code snippets taken from:
@@ -18,12 +27,3 @@ Reference and code snippets taken from:
 - https://mojoauth.com/security-guides/sha-1-in-javascript-in-browser
 - https://medium.com/@thomas_40553/how-to-secure-encrypt-and-decrypt-data-within-the-browser-with-aes-gcm-and-pbkdf2-057b839c96b6
 - https://codepen.io/empatheticpolyglot/pen/LWBLNW
-
-Gallery:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/86601c71-4af2-4fe6-bfb9-28d52e38d276" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/259d906f-233f-4ad1-9cc9-6c03bcf3b63a" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ac810207-c109-41df-83b0-0730db512295" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/aaf15ae0-5db8-4ef6-8833-2a38b7b481bd" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/007e0532-6aa7-41d6-a0de-04b822acc073" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c7e5675d-5292-4c83-a395-58c5145d1e20" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bc031b5e-4c32-4e31-a177-1a620b2d3909" />
