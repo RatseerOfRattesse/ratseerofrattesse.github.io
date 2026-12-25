@@ -1637,6 +1637,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 .scene {
     position: relative;
+    overflow-y: clip;
 }
 
 .sceneBG {
@@ -1648,6 +1649,12 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 .sceneInteractable {
     position: absolute;
+    user-select: none;
+}
+
+.sceneSprite {
+    
+    pointer-events: none;
 }
 
 .sceneButton {
@@ -1656,19 +1663,18 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     height: 10%;
     object-fit: contain;
     z-index: 3;
-    place-self: center;
     cursor: pointer;
 }
 
 #sceneText {
     display: none;
-    background-color: hsla(267, 57%, 78%, 0.5);
+    background-color: hsla(245, 25%, 18%, 0.8);
     border-color: #eb6f92;
     position: fixed;
     gap: 1vh;
     width: 95vw;
     height: 15vh;
-    z-index: 4;
+    z-index: 10000;
     padding: 1vh;
     border-radius: 10px;
     margin: 1vh auto;

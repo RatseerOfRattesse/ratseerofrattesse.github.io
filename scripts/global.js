@@ -200,6 +200,7 @@ if (isDesktop) {
 //Interactable scene tech
 const scenes = document.querySelectorAll(".scene")
 const textBox = document.getElementById("sceneText");
+
 /*
 retractTextBox();
 
@@ -210,8 +211,6 @@ window.addEventListener("scroll", () => {
 function retractTextBox() {
   if (window.scrollY < 5) {
     textBox.style.display = `none`;
-  } else {
-    textBox.style.display = `flex`;
   }
 }
 */
@@ -312,7 +311,6 @@ function playSceneText() {
       currentSceneInteractable = null;
       textBox.style.display = `none`;
     }
-  } else {
   }
 }
 
