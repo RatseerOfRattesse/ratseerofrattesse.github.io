@@ -251,55 +251,12 @@ function interactWithScene(id) {
   }
 }
 
-const dialoguePortraits = {
-  "ari": {
-    img: "/assets/img/misc/ododi/portraits/ari.png",
-    display: "Aryon Hastor"
-  },
-  "bia": {
-    img: "/assets/img/misc/ododi/portraits/bia.png",
-    display: "Bia Hastor"
-  },
-  "lloyd": {
-    img: "/assets/img/misc/ododi/portraits/lloyd.png",
-    display: "Lloyden Limril"
-  },
-  "rosa": {
-    img: "/assets/img/misc/ododi/portraits/rosa.png",
-    display: "Rosalith Verosaven"
-  },
-  "dan": {
-    img: "/assets/img/misc/ododi/portraits/dan.png",
-    display: "Dan Verosaven"
-  },
-  "noka":  {
-    img: "/assets/img/misc/ododi/portraits/noka.png",
-    display: "Noka Acquiesce"
-  },
-  "arodorros":  {
-    img: "/assets/img/misc/ododi/portraits/arodorros.png",
-    display: "Arodorros Nayirah"
-  },
-  "castell": {
-    img: "/assets/img/misc/ododi/portraits/castell.png",
-    display: "Castell"
-  },
-  "halos": {
-    img: "/assets/img/misc/ododi/portraits/halos.png",
-    display: "Halos"
-  },
-  "idi0cy": {
-    img: "/assets/img/misc/ododi/portraits/idi0cy.png",
-    display: "idi0cy"
-  }
-};
-
 const dialogue = document.getElementById("sceneDialogue");
 const portrait = document.getElementById("scenePortrait");
 let sceneTextIteration = 0;
 function playSceneText() {
   if (currentSceneInteractable != null) {
-    let author = currentSceneInteractable.getAttribute("data-scene-author");
+    let author = currentSceneInteractable.getAttribute("data-scene-author" + sceneTextIteration);
     if (author) {
       portrait.src = dialoguePortraits[author].img;
       dialogue.children[0].innerText = dialoguePortraits[author].display;

@@ -1682,10 +1682,14 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     animation: fadeInTop 0.8s ease-in-out forwards;
     transition: all 0.2s ease-in-out;
     overflow-y: hidden;
+    .small {
+        color: #e0def4;
+    }
 }
 
 #sceneDialogue {
     color: #e0def4;
+    width: 100%;
 }
 
 #scenePortrait {
