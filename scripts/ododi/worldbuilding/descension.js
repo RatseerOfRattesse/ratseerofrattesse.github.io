@@ -3,7 +3,6 @@ var blocker = document.getElementById("blocker");
 var closeButton = document.getElementsByClassName("closeModal")[1];
 var clearance = document.getElementById("clearance");
 var output = document.getElementById("keyboardOutput");
-const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 fakeSecurity.style.display = "block";
 

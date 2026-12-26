@@ -414,10 +414,11 @@ button:hover {
 }
 
 #footer {
-    background-color: #26233a;
+    background-color: #26233a65;
     z-index: 1000;
     .navbar {
         position: relative;
+        background-color: transparent;
     }
     .navPath {
         @media (max-width: 768px) {

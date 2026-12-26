@@ -1,5 +1,4 @@
 var copyButton = document.getElementById("copyLink");
-const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 document.addEventListener('keydown', (event) => {
   if (!window.lightboxOpen) {

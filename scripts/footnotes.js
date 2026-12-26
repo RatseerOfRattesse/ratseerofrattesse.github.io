@@ -3,7 +3,6 @@ var returnButton = document.getElementById("returnFootnote");
 var currentNote;
 var note;
 var focused = false;
-const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 async function openFootnote(noteLink, index) {
     note = container.children[index-1];

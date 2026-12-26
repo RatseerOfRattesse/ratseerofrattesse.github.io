@@ -9,8 +9,6 @@ closeButton.onclick = function() {
     blocker.style.display = "none";
 }
 
-const isDesktop = window.matchMedia("(min-width: 768px)").matches;
-
 if (isDesktop) {
     const script = document.createElement('script');
     script.src = "../../../../scripts/ododi/worldbuilding/dysphorium_desktop.js";

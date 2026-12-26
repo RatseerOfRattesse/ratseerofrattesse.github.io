@@ -1,5 +1,9 @@
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-const isDesktop = window.matchMedia("(min-width: 768px)").matches;
+var isDesktop = window.matchMedia("(min-width: 768px)").matches;
+
+window.addEventListener("resize", () => {
+  isDesktop = window.matchMedia("(min-width: 768px)").matches;
+});
 
 // NAVBAR RETRACTION
 let lastScrollY = window.scrollY;
@@ -12,16 +16,16 @@ window.addEventListener("scroll", () => {
     navbar.style.transform = `translateY(-100%)`;
   } else {
     navbar.style.transform = `unset`;
-    //waitNavbar();
   }
 })
 
-/*
-async function waitNavbar() {
-  await wait(4000);
-  navbar.style.transform = `translateY(-100%)`;
-}
-*/
+window.addEventListener("mousemove", (event) => {
+  if (event.y < 170) {
+    navbar.style.transform = `unset`;
+  } else {
+    navbar.style.transform = `translateY(-100%)`;
+  }
+})
 
 // UNFINISHED MODAL
 var mainModal = document.getElementById("mainModal");

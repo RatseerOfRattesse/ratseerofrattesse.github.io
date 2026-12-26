@@ -11,10 +11,9 @@ var scrollPercent = scrollableDistance > 0
 
 var indicatorPos = 0;
 
-const isDesktop = window.matchMedia("(min-width: 768px)").matches;
-
 indicatorPos = 0.4175*scrollPercent;
 if (isDesktop) {
+    console.log("rat");
     scrollIndicator.style.transform= `translate3d(-0.9vw, ${indicatorPos+18}svh, 0)`
 } else {
     scrollIndicator.style.transform= `translate3d(-0.9vw, ${indicatorPos-31}svh, 0)`

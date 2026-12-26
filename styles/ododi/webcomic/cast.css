@@ -3,11 +3,11 @@
 }
 
 #ari {
-    right: 3%;
-    bottom: 19%;
+    right: 3.25%;
+    bottom: 19.5%;
     z-index: 1;
     > .sceneSprite {
-        width: 12.5em;
+        width: 12em;
     }
     > .sceneButton {
         left: 27%;
@@ -16,10 +16,10 @@
 }
 
 #noka {
-    right: 10.5%;
-    bottom: 19.5%;
+    right: 10.25%;
+    bottom: 19.75%;
     > .sceneSprite {
-        width: 10em;
+        width: 9.75em;
     }
     > .sceneButton {
         left: 70%;
@@ -28,11 +28,11 @@
 }
 
 #bia {
-    right: 20%;
-    bottom: 14%;
+    right: 19.25%;
+    bottom: 15.25%;
     z-index: 1;
     > .sceneSprite {
-        width: 13em;
+        width: 12.6em;
     }
     > .sceneButton {
         left: 15%;
@@ -41,8 +41,8 @@
 }
 
 #rosa {
-    right: 29%;
-    bottom: 21.5%;
+    right: 28.05%;
+    bottom: 21%;
     > .sceneSprite {
         width: 13.5em;
     }
@@ -53,10 +53,10 @@
 }
 
 #lloyd {
-    left: 37.5%;
-    bottom: 9%;
+    left: 37.25%;
+    bottom: 9.6%;
     > .sceneSprite {
-        width: 14em;
+        width: 13.75em;
     }
     > .sceneButton {
         left: 45%;
@@ -65,12 +65,12 @@
 }
 
 #dan {
-    left: 26.5%;
-    bottom: 9%;
+    left: 26.75%;
+    bottom: 10.5%;
     > .sceneSprite {
-        width: 18.5em;
+        width: 17.75em;
     }
-    > .sceneButton {
+    > .sceneButton {    
         left: 20%;
         top: 25%;
     }
