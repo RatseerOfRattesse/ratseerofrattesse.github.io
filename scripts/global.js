@@ -253,17 +253,25 @@ function interactWithScene(id) {
 
 const dialogue = document.getElementById("sceneDialogue");
 const portrait = document.getElementById("scenePortrait");
+var lastSceneInteractable;
 let sceneTextIteration = 0;
 function playSceneText() {
   if (currentSceneInteractable != null) {
+    if (lastSceneInteractable != currentSceneInteractable) {
+      sceneTextIteration = 0;
+    }
     let author = currentSceneInteractable.getAttribute("data-scene-author" + sceneTextIteration);
     if (author) {
       portrait.src = dialoguePortraits[author].img;
       dialogue.children[0].innerText = dialoguePortraits[author].display;
+      portrait.style.display = `block`;
+    } else {
+      portrait.style.display = `none`;
+      dialogue.children[0].innerText = toTitleCase(currentSceneInteractable.getAttribute("id"));
     }
     let html = currentSceneInteractable.getAttribute("data-scene-text" + sceneTextIteration);
     if (html != null) {
-      html += `<p class="sceneTextHint">PRESS ENTER TO CONTINUE</p>`;
+      html += `<p class="sceneTextHint">PRESS ENTER TO CONTINUE</p>`; 
       dialogue.children[1].innerHTML = html;
       sceneTextIteration ++;
       textBox.style.display = `flex`;
@@ -273,6 +281,7 @@ function playSceneText() {
       textBox.style.display = `none`;
     }
   }
+  lastSceneInteractable = currentSceneInteractable;
 }
 
 if (scenes) {
@@ -296,7 +305,18 @@ async function animateScene() {
   }
 }
 
+function toSentenceCase(str) {
+  if (!str) return "";
+  return str.charAt(0).toUpperCase() + str.slice(1).toLowerCase();
+}
 
+/* thanks stack overflow! im lazy i totally couldve written this myself lmao */
+function toTitleCase(str) {
+  return str.replace(
+    /\w\S*/g,
+    text => text.charAt(0).toUpperCase() + text.substring(1).toLowerCase()
+  );
+}
 
 //FOLLOWING CODE AND COMMENT PROVIDED BY MICHAEL WENDER https://gist.github.com/mwender/6e9391db550102508a7f2db08d215599
 /**

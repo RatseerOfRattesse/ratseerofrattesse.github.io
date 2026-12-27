@@ -1,27 +1,35 @@
 const dialoguePortraits = {
   "ari": {
-    img: "/assets/img/misc/ododi/portraits/ari.png",
+    img: "/assets/img/misc/ododi/webcomic/cast/ahnfast/portraits/ari.png",
     display: "Aryon Hastor"
   },
   "bia": {
-    img: "/assets/img/misc/ododi/portraits/bia.png",
+    img: "/assets/img/misc/ododi/webcomic/cast/ahnfast/portraits/bia.png",
     display: "Bia Hastor"
   },
   "lloyd": {
-    img: "/assets/img/misc/ododi/portraits/lloyd.png",
+    img: "/assets/img/misc/ododi/webcomic/cast/ahnfast/portraits/lloyd.png",
     display: "Lloyden Limril"
   },
   "rosa": {
-    img: "/assets/img/misc/ododi/portraits/rosa.png",
+    img: "/assets/img/misc/ododi/webcomic/cast/ahnfast/portraits/rosa.png",
     display: "Rosalith Verosaven"
   },
   "dan": {
-    img: "/assets/img/misc/ododi/portraits/dan.png",
+    img: "/assets/img/misc/ododi/webcomic/cast/ahnfast/portraits/dan.png",
     display: "Dan Verosaven"
   },
   "noka":  {
-    img: "/assets/img/misc/ododi/portraits/noka.png",
+    img: "/assets/img/misc/ododi/webcomic/cast/ahnfast/portraits/noka.png",
     display: "Noka Acquiesce"
+  },
+  "bird1":  {
+    img: "/assets/img/misc/ododi/webcomic/cast/ahnfast/portraits/bird1.png",
+    display: "Bird"
+  },
+  "bird2":  {
+    img: "/assets/img/misc/ododi/webcomic/cast/ahnfast/portraits/bird2.png",
+    display: "Bird"
   }
 };
 

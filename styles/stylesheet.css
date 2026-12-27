@@ -1661,7 +1661,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 .sceneButton {
     inset: 0;
     position: absolute;
-    height: 10%;
+    height: 2em;
     object-fit: contain;
     z-index: 3;
     cursor: pointer;

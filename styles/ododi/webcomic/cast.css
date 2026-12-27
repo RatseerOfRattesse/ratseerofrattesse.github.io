@@ -1,25 +1,22 @@
+html {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
 #ahnfast {
     height: 100vh;
 }
 
-#ari {
-    right: 3.25%;
-    bottom: 19.5%;
+#bird1 {
+    left: 3.25%;
+    bottom: 6%;
     z-index: 1;
     > .sceneSprite {
-        width: 12em;
-    }
-    > .sceneButton {
-        left: 27%;
-        top: 25%;
-    }
-}
-
-#noka {
-    right: 10.25%;
-    bottom: 19.75%;
-    > .sceneSprite {
-        width: 9.75em;
+        width: 30em;
     }
     > .sceneButton {
         left: 70%;
@@ -27,36 +24,163 @@
     }
 }
 
-#bia {
-    right: 19.25%;
-    bottom: 15.25%;
-    z-index: 1;
+
+#bird2 {
+    right: 0.5%;
+    bottom: 43.5%;
     > .sceneSprite {
-        width: 12.6em;
+        width: 8em;
     }
     > .sceneButton {
-        left: 15%;
+        left: 25%;
+        top: 30%;
+    }
+}
+
+#backpack {
+    right: 0%;
+    bottom: 16%;
+    z-index: 1;
+    > .sceneSprite {
+        width: 4.1em;
+    }
+    > .sceneButton {
+        left: 40%;
+        top: 30%;
+    }
+}
+
+#bottles {
+    right: 3%;
+    bottom: 10.25%;
+    z-index: 1;
+    > .sceneSprite {
+        width: 8.5em;
+    }
+    > .sceneButton {
+        left: 20%;
+        top: 40%;
+    }
+}
+
+#hat {
+    right: 14.4%;
+    bottom: 33.25%;
+    z-index: 1;
+    > .sceneSprite {
+        width: 6.5em;
+    }
+    > .sceneButton {
+        left: 30%;
+        top: 10%;
+    }
+}
+
+#lights {
+    right: 2%;
+    top: -1%;
+    z-index: 1;
+    > .sceneSprite {
+        width: 83.2em;
+    }
+    > .sceneButton {
+        left: 38.25%;
+        top: 76%;
+    }
+}
+
+#runeflower {
+    left: 27%;
+    top: 35%;
+    > .sceneSprite {
+        width: 4em;
+    }
+    > .sceneButton {
+        left: 29%;
+        top: 26%;
+    }
+}
+
+#stones {
+    right: 21.75%;
+    bottom: -0.6%;
+    z-index: 1;
+    > .sceneSprite {
+        width: 36em;
+    }
+    > .sceneButton {
+        left: 42%;
+        top: 52%;
+    }
+}
+
+#sword {
+    right: 2.5%;
+    bottom: 16%;
+    > .sceneSprite {
+        width: 6.8em;
+    }
+    > .sceneButton {
+        left: 40%;
+        top: 30%;
+    }
+}
+
+#ari {
+    right: 3%;
+    bottom: 18.5%;
+    z-index: 1;
+    > .sceneSprite {
+        width: 13.75em;
+    }
+    > .sceneButton {
+        left: 30%;
+        top: 25%;
+    }
+}
+
+#noka {
+    right: 9.8%;
+    bottom: 19.75%;
+    > .sceneSprite {
+        width: 10.25em;
+    }
+    > .sceneButton {
+        left: 65%;
+        top: 15%;
+    }
+}
+
+#bia {
+    right: 15.85%;
+    bottom: 14.6%;
+    z-index: 1;
+    > .sceneSprite {
+        width: 16.3em;
+    }
+    > .sceneButton {
+        left: 10%;
         top: 15%;
     }
 }
 
 #rosa {
-    right: 28.05%;
-    bottom: 21%;
+    right: 26%;
+    bottom: 19.25%;
     > .sceneSprite {
-        width: 13.5em;
+        width: 16em;
     }
     > .sceneButton {
-        left: 50%;
+        left: 43%;
         top: 25%;
     }
 }
 
 #lloyd {
-    left: 37.25%;
-    bottom: 9.6%;
+    left: 37%;
+    bottom: 16.35%;
     > .sceneSprite {
-        width: 13.75em;
+        width: 14.25em;
     }
     > .sceneButton {
         left: 45%;
@@ -66,9 +190,9 @@
 
 #dan {
     left: 26.75%;
-    bottom: 10.5%;
+    bottom: 16%;
     > .sceneSprite {
-        width: 17.75em;
+        width: 18.25em;
     }
     > .sceneButton {    
         left: 20%;
