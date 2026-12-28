@@ -6,8 +6,8 @@ Built in IntelliJ because I know the keyboard shortcuts and don't wanna install 
 
 Here's a few screenies for the reviewers.
 
-This Week: Unidentified Dimensional Transgressors
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/96f6c7dc-5d0f-4778-88c6-a4c4718a4bfe" />
+This Week: Cast Ahnfast Scene/Diorama
+<img width="1899" height="1009" alt="image" src="https://github.com/user-attachments/assets/8b56847c-2bdd-4c47-b7c0-f1eb1cb4ebc7" />
 
 Gallery:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/86601c71-4af2-4fe6-bfb9-28d52e38d276" />
@@ -17,6 +17,7 @@ Gallery:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/007e0532-6aa7-41d6-a0de-04b822acc073" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c7e5675d-5292-4c83-a395-58c5145d1e20" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bc031b5e-4c32-4e31-a177-1a620b2d3909" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/96f6c7dc-5d0f-4778-88c6-a4c4718a4bfe" />
 
 Built previously with Material for MkDocs and currently undergoing a revamp using pure CSS/HTML/JS. For the like five people who saw it, the old site is defunct and will not be coming back. Its files may still be viewed in the 'old' folder of the repo root. The ODODIWiki site is still up at its usual URL, and its repo is public per usual. It will probably also be archived.
 
