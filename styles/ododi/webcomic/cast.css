@@ -66,7 +66,7 @@ html::-webkit-scrollbar {
 #hat {
     right: 14.4%;
     bottom: 33.25%;
-    z-index: 1;
+    z-index: 2;
     > .sceneSprite {
         width: 6.5em;
     }
