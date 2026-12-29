@@ -54,6 +54,21 @@ p a:hover:not(.footnoteLink), li a:hover:not(.footnoteLink) {
     transition: all 0.2s ease-in-out;
 }
 
+a img.imgButton:hover {
+    display: inline-block;
+    transform: scale(1.1);
+    z-index: 1;
+    transition: all 0.2s ease-in-out;
+}
+
+.imgButton {
+    height: 10vh; 
+    text-decoration: none;
+    @media (max-width: 768px) {
+        height: 3vh;
+    }
+}
+
 button:hover {
     transform: scale(1.1);
     z-index: 1;

@@ -102,10 +102,9 @@
     width: 55vw;
 }
 
-.pageContainer {
+.comicContainer {
     justify-content: center;
     display: flex;
-
 }
 
 .webcomic {

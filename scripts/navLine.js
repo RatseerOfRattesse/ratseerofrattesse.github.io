@@ -13,7 +13,6 @@ var indicatorPos = 0;
 
 indicatorPos = 0.4175*scrollPercent;
 if (isDesktop) {
-    console.log("rat");
     scrollIndicator.style.transform= `translate3d(-0.9vw, ${indicatorPos+18}svh, 0)`
 } else {
     scrollIndicator.style.transform= `translate3d(-0.9vw, ${indicatorPos-31}svh, 0)`

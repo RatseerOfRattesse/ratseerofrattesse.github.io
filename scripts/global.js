@@ -8,7 +8,6 @@ window.addEventListener("resize", () => {
 // NAVBAR RETRACTION
 let lastScrollY = window.scrollY;
 const navbar = document.getElementsByClassName("navbar")[0];
-
 window.addEventListener("scroll", () => {
   const currentScrollY = window.scrollY;
 
@@ -20,10 +19,12 @@ window.addEventListener("scroll", () => {
 })
 
 window.addEventListener("mousemove", (event) => {
-  if (event.y < 170) {
+  if (event.y < 30) {
     navbar.style.transform = `unset`;
   } else {
-    navbar.style.transform = `translateY(-100%)`;
+    if (event.y > 170) {
+      navbar.style.transform = `translateY(-100%)`;
+    }
   }
 })
 
@@ -52,6 +53,14 @@ document.addEventListener('keydown', (event) => {
         mainModal.style.display = "none";
     }
 });
+
+//Dynamically sized blank thing
+var blanks = document.querySelectorAll('.blank');
+if (blanks != null) {
+  for(i=0; i<=blanks.length-1; i++) {
+    blanks[i].style.height = blanks[i].getAttribute(`data-height`);
+  }
+}
 
 // Funky thing that goes from + to x
 var plusXs = document.querySelectorAll('.plusX');
