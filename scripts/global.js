@@ -448,13 +448,68 @@ async function fetchComicJSON() {
 
 //Link all comic link classed hrefs to latest page
 async function loadLatestComic() {
-  var comicLinks = document.querySelectorAll('.comicLink');
   let comicJSON = await fetchComicJSON();
+
+  let latestPage = comicJSON.pages[comicJSON.pages.length-1];
+  
+  var comicLinks = document.querySelectorAll('.comicLink');
   if (comicLinks != null) {
     for(i=0; i<=comicLinks.length-1; i++) {
       comicLinks[i].href = "/ododi/comic.html?page="+(comicJSON.pages.length-1);
     }
   }
+
+  var comicDates = document.querySelectorAll('.comicDate');
+  if (comicDates != null) {
+    for(i=0; i<=comicDates.length-1; i++) {
+      comicDates[i].innerText = latestPage.time.year + " " + latestPage.time.month + " " + latestPage.time.date;
+    }
+  }
+
+  var comicChapterDisplays = document.querySelectorAll('.comicChapterDisplay');
+  if (comicChapterDisplays != null) {
+    for(i=0; i<=comicChapterDisplays.length-1; i++) {
+      comicChapterDisplays[i].innerText = latestPage.title;
+    }
+  }
 }
 
 loadLatestComic();
+
+const vol1ChapterLengths = [1, 30];
+
+function getComicVolume(number) {
+  if (number) {
+    return "vol1";
+  }
+}
+
+function getComicVolumeTitle(number) {
+  if (number) {
+    return "Hourglass Demons";
+  }
+}
+
+function getComicChapter(number) {
+  if (number <= 0) {
+    return "frontmatter";
+  } else if (number <= 30) {
+    return "prologue";
+  }
+}
+
+function getComicChapterTitle(number) {
+  if (number <= 0) {
+    return "Frontmatter";
+  } else if (number <= 30) {
+    return "The Council Convenes";
+  }
+}
+
+function getComicChapterIndex(number) {
+  if (number <= 0) {
+    return 0;
+  } else if (number <= 30) {
+    return 1;
+  }
+}

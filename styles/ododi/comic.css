@@ -24,6 +24,10 @@
 .webcomicPage {
     box-shadow: 0 0px 8px 0 #ee60b1;
     border: 1px solid #c4a7e7;
+    width: 66vw;
+    @media (max-width: 768px) {
+        width: 100vw;
+    }
 }
 
 .comicContainer {
@@ -72,6 +76,7 @@
     display: flex;
     @media (max-width: 768px) {
         flex-direction: column;
+        line-height: 0.7;
     }
 }
 

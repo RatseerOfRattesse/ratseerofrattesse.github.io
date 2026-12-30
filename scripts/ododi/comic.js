@@ -11,8 +11,6 @@ let blogContent = document.getElementById(`blogContent`);
 let pageImg = document.getElementsByClassName(`webcomicPage`)[0];
 let nums = document.getElementsByClassName(`comicNum`);
 
-const vol1ChapterLengths = [1, 30];
-
 async function loadPage() {
   let comicJSON = await fetchComicJSON();
   let valid = true;
@@ -63,7 +61,7 @@ async function loadPage() {
     if (iteration2 > 2 || iteration > 1) displayNum = lowerBound + "+" + pageNum;
 
     let decrement = 0;
-    for (i = getChapterIndex(pageNum)-1; i >= 0 ; i--) {
+    for (i = getComicChapterIndex(pageNum)-1; i >= 0 ; i--) {
       decrement += vol1ChapterLengths[i];
     }
 
@@ -80,13 +78,13 @@ async function loadPage() {
         blogContent.innerHTML =  "</p>" + notFoundFlavourText[randomText] + "<p>";
         return;
     } else {
-      titleText.innerText = getChapter(pageNum, true).toUpperCase() + "-" + inChapter + " | " + page.title;
-      date = months[page.time.month-1] + " " + page.time.date + getDateSuffix(page.time.date) + " " + page.time.year;
+      titleText.innerText = getComicChapter(pageNum, true).toUpperCase() + "-" + inChapter + " | " + page.title;
+      date.innerText = months[page.time.month-1] + " " + page.time.date + getDateSuffix(page.time.date) + " " + page.time.year;
       blogContent.innerHTML = page.blog;
       if (page.img) {
         pageImg.src = page.img;
       } else {
-        pageImg.src = "/assets/img/art/comic/" + getVolume(pageNum) + "/" + getChapter(pageNum) + "/" + getChapter(pageNum) + "-" + inChapter + ".png";
+        pageImg.src = "/assets/img/art/comic/" + getComicVolume(pageNum) + "/" + getComicChapter(pageNum) + "/" + getComicChapter(pageNum) + "-" + inChapter + ".png";
       }
       for(i=0; i<=nums.length-1; i++) {
         nums[i].innerHTML = displayNum;
@@ -133,39 +131,3 @@ async function loadPage() {
 }
 
 loadPage();
-
-function getVolume(number) {
-  if (number) {
-    return "vol1";
-  }
-}
-
-function getVolumeTitle(number) {
-  if (number) {
-    return "Hourglass Demons";
-  }
-}
-
-function getChapter(number) {
-  if (number <= 0) {
-    return "frontmatter";
-  } else if (number <= 30) {
-    return "prologue";
-  }
-}
-
-function getChapterTitle(number) {
-  if (number <= 0) {
-    return "Frontmatter";
-  } else if (number <= 30) {
-    return "The Council Convenes";
-  }
-}
-
-function getChapterIndex(number) {
-  if (number <= 0) {
-    return 0;
-  } else if (number <= 30) {
-    return 1;
-  }
-}

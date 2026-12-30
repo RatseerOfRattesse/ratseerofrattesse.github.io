@@ -54,15 +54,27 @@ body {
 }
 #layer1 {
     transform:translate3d(0, 250px,-.7px) scale(1.7);
+    @media (max-width: 768px) {
+        transform:translate3d(0, 150px,-.7px) scale(1.7);
+    }
 }
 #layer2 {
     transform:translate3d(0, 1000px,-.4px) scale(1.6);
+    @media (max-width: 768px) {
+        transform:translate3d(0, 400px,-.4px) scale(1.6);
+    }
 }
 #layer3 {
     transform:translate3d(0, 2000px,-.1px) scale(1.1);
+    @media (max-width: 768px) {
+        transform:translate3d(0, 450px,-.1px) scale(1.1);
+    }
 }
 #layer4 {
     transform:translate3d(0, 2500px,.1px) scale(.9);
+    @media (max-width: 768px) {
+        transform:translate3d(0, 500px,.1px) scale(.9);
+    }
     img {
         -webkit-mask-image: linear-gradient(to bottom, black 90%, transparent);
         mask-image: linear-gradient (to bottom, black 90%, transparent);
@@ -72,6 +84,9 @@ body {
 }
 #layer5 {
     transform:translate3d(0, 3250px,.2px) scale(.8);
+    @media (max-width: 768px) {
+        transform:translate3d(0, 650px,.2px) scale(.8);
+    }
     img {
         -webkit-mask-image: linear-gradient(to bottom, black 90%, transparent);
         mask-image: linear-gradient (to bottom, black 90%, transparent);

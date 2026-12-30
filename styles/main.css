@@ -96,7 +96,7 @@ body::before {
     position: fixed;
 }
 
-.content {
+.content{
     min-width: 0;
 }
 
@@ -106,7 +106,7 @@ body::before {
 
 .splashArt {
     z-index: 999;
-    height: 95vh;
+    min-height: 95vh;
     text-align: right;
     align-items: bottom;
     position: relative;
@@ -156,7 +156,7 @@ body::before {
 
 .art {
     z-index: 999;
-    height: 95vh;
+    min-height: 95vh;
     text-align: left;
     align-items: bottom;
     position: relative;
@@ -191,9 +191,9 @@ body::before {
 
 .ododi {
     z-index: 999;
-    height: 95vh;
     text-align: left;
     position: relative;
+    min-height: 95vh;
 }
 
 .ododiDivider {
@@ -230,7 +230,7 @@ body::before {
 
 .extras {
     z-index: 999;
-    height: 95vh;
+    min-height: 95vh;
     text-align: left;
     align-items: top;
     position: relative;
@@ -254,7 +254,7 @@ body::before {
 
 .about {
     z-index: 999;
-    height: 95vh;
+    min-height: 95vh;
     text-align: left;
     align-items: top;
     position: relative;
