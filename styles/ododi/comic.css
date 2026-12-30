@@ -84,6 +84,7 @@
 }
 
 #blogContent {
+    text-indent: 5%;
     padding: 1vh;
     background-color: #1f1d2e;
     border-radius: 10px;
