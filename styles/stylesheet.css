@@ -158,9 +158,6 @@ button:hover {
     float: right;
     font-size: 2vw;
     font-weight: bold;
-    @media (max-width: 768px) {
-        font-size: 5vw;
-    }
 }
 
 .closeModal:hover,
@@ -289,7 +286,6 @@ button:hover {
 }
 
 .alignedColumn {
-    display: flex;
     align-items: center;
     margin: 0 20vw;
     padding: 1vw;
@@ -637,23 +633,12 @@ code {
   break-inside: avoid;
 }
 
-.columns2 {
-    column-count: 2;
-    column-gap: 1vh;
+.columns {
+    display: flex;
+    gap: 1vh;
     @media (max-width: 768px) {
-        display: flex;
-        gap: 1vh;
         flex-direction: column;
-    }
-}
-
-.columns3 {
-    column-count: 3;
-    column-gap: 1vh;
-    @media (max-width: 768px) {
-        display: flex;
-        gap: 1vh;
-        flex-direction: column;
+        gap: 5vh;
     }
 }
 
@@ -1204,7 +1189,7 @@ img.lightboxCapable {
 
 .alignedDivider {
     border-left: 2px solid #eb6f92;
-    height: 10vh;
+    height: 10em;
     margin: 0 1vw;
     @media (max-width: 768px) {
         display: none;

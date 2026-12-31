@@ -157,23 +157,3 @@ webcomicButton {
   float: left;
   width: 16%;
 }
-
-.columnPFP {
-    width: 8vw;
-    margin: 0 1vw 0 0;
-}
-
-.bioLeft {
-    margin-right: 1vw;
-    p {
-        @media (max-width: 768px) {
-            display: none;
-        }
-    }
-    h1 {
-        @media (max-width: 768px) {
-            writing-mode: vertical-rl;
-            text-orientation: upright;
-        }
-    }
-}

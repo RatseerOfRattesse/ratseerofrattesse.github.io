@@ -1,7 +1,29 @@
 .creditParagraph {
     background: hsl(267deg 57% 78% / 0.1);
 }
-
 .credit {
-    margin-bottom: 5vw;
+    margin: 10vh 5vw;
+}
+
+.creditMain {
+    margin: 5vh 15vw;
+    @media (max-width: 768px) {
+        margin: 10vh 5vw; 
+    }
+}
+
+.columnPFP {
+    width: 15vh;
+}
+
+.bioLeft, .bioRight {
+    margin: 2vh;
+}
+
+.bioLeft {
+    float: left;
+}
+
+.bioRight {
+    float: right;
 }
