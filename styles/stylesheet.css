@@ -253,6 +253,7 @@ button:hover {
     align-items: center;
     margin: 0 20vw;
     padding: 1vw 2vw;
+    gap: 1vw;
     @media (max-width: 768px) {
         margin: 5vw;
         padding: 4vw;
@@ -298,7 +299,6 @@ button:hover {
 
 .alignedImage {
     width: 10vw;
-    margin: 1vw 1vw 1vw 1vw;
 }
 
 .indented {
@@ -677,8 +677,7 @@ code {
 
 .pfp {
     object-fit: cover;
-    -webkit-mask-image: radial-gradient(circle, black 50%, transparent 50%);
-    mask-image: radial-gradient(circle, black 50%, transparent 50%);
+    border-radius: 50%;
 }
 
 .lightboxImg {
@@ -1193,9 +1192,9 @@ img.lightboxCapable {
 }
 
 .alignedDivider {
+    align-self: center;
     border-left: 2px solid #eb6f92;
     height: 10em;
-    margin: 0 1vw;
     @media (max-width: 768px) {
         display: none;
     }
