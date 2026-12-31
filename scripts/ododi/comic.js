@@ -80,7 +80,13 @@ async function loadPage() {
     } else {
       titleText.innerText = getComicChapter(pageNum, true).toUpperCase() + "-" + inChapter + " | " + page.title;
       date.innerText = months[page.time.month-1] + " " + page.time.date + getDateSuffix(page.time.date) + " " + page.time.year;
-      blogContent.innerHTML = page.blog;
+
+      let blogHTML = "";
+      for(i=0; i<=page.blog.length-1; i++) {
+        blogHTML += page.blog[i];
+      }
+      blogContent.innerHTML = blogHTML;
+
       if (page.img) {
         pageImg.src = page.img;
       } else {
@@ -105,7 +111,9 @@ async function loadPage() {
           rights[i].parentElement.href = "/ododi/comic.html?page=" + (pageNum+1);
         } else {
           rights[i].parentElement.removeAttribute(`href`);
-          rights[i].style.opacity = `0.5`;
+          if (!rights[i].classList.contains(`webcomicPage`)) {
+            rights[i].style.opacity = `0.5`;
+          }
         }
       }
       let left2s = document.getElementsByClassName(`left2`);

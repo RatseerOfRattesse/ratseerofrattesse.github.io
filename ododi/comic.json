@@ -9,8 +9,8 @@
                 "month": 12,
                 "year": 2026
             },
-            "title": "The Council Convenes",
-            "blog": "<p>paragraph</p><p>a</p>"
+            "title": "HOURGLASS DEMONS",
+            "blog": "<p>This page hasn't been made yet.</p>"
         },
         {
             "num": 1,
@@ -21,7 +21,11 @@
                 "year": 2026
             },
             "title": "The Council Convenes",
-            "blog": "<p>paragraph</p><p>ab</p>"
+            "blog": [
+                "<p>Prologue cover!!! Depicting Kaaldenvale and a spooky ominous ship floating around it wowoooh what could it beeee.</p>",
+                "<p>This page was very simple to compose, just a big sphere with some text to frame it. I was particularly inspired by <a href='https://www.goodbyetohalos.com/comic/chapter-1-part-1-107108'>page 108</a> of the webcomic Goodbye to Halos, where you can see a giant ominous floating thing and it's got an anime ass title card with runes below it. Very much inspired, love that comic.</p>",
+                "<p>'Homeworld' kind of implies the fae have more than one, which is wrong lol</p>"
+            ]
         },
         {
             "num": 2,
@@ -31,8 +35,12 @@
                 "month": 12,
                 "year": 2026
             },
-            "title": "The Council Convenes",
-            "blog": "<p>paragraph</p><p>ab</p>"
+            "title": "Dinner Commences",
+            "blog": [
+                "<p>Whatdafuck are those.</p>",
+                "<p>I just realized I'm gonna have to draw this fuckass geographically accurate planet thrice in this intro sequence. 2/3! Anyway, the Latticetrotter is just the name of the spooky ship that's now disappeared beyond the horizon. It trots along the dasal lattice, you see. What's a dasal revaluation, you ask? Only time will tell... I certainly won't.</p>",
+                "<p>You'll also note we seem to be... zooming out? But the planet's over there! I don't wanna go into the darkness! Well, there's also some funky planet sized spooky claws over there, so it's up to you I guess."
+            ]
         },
         {
             "num": 3,
@@ -42,8 +50,8 @@
                 "month": 12,
                 "year": 2026
             },
-            "title": "The Council Convenes",
-            "blog": "<p>paragraph</p><p>ab</p>"
+            "title": "Untitled",
+            "blog": "<p>This page hasn't been made yet.</p>"
         },
         {
             "num": 4,
@@ -57,8 +65,11 @@
                 "month": 12,
                 "year": 2026
             },
-            "title": "The Council Convenes",
-            "blog": "<p>paragraph</p><p>aaab</p>"
+            "title": "To Grim's Distaste",
+            "blog": [
+                "<p>Grim doesn't quite like their meal.</p>",
+                "<p>It's unfortunately a bit unclear, but Grim is currently spitting out the planet model back into the tactical tank. This page was a lot of trouble! Lots of characters and I in particular had some issue getting the cult relations guy ( with the gold hair ) to look the same in both panels. Quite happy with the text style of Grim's speech bubble though.</p>"
+            ]
         }
     ]
 }

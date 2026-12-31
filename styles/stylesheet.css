@@ -47,11 +47,16 @@ hr {
     background-color: #6e6a86;
 }
 
-p a:hover:not(.footnoteLink), li a:hover:not(.footnoteLink) {
+p a:hover, li a:hover {
     display: inline-block;
     transform: scale(1.1);
     z-index: 1;
     transition: all 0.2s ease-in-out;
+    text-indent: 0%;
+}
+
+p a, li a {
+    text-indent: 0%;
 }
 
 a img.imgButton:hover {
